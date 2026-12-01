@@ -1,22 +1,22 @@
 {
-  "lastRun": "2026-11-28T11:01:25.688Z",
-  "nextRun": "2026-12-01T03:00:00.000Z",
+  "lastRun": "2026-12-01T20:04:50.521Z",
+  "nextRun": "2026-12-04T03:00:00.000Z",
   "schedule": "每 3 天 03:00（本机计划任务）/ GitHub Actions cron",
-  "durationMs": 2447,
+  "durationMs": 3485,
   "status": "ok",
   "version": "0.2.2-rc.5",
   "previousVersion": "0.2.2-rc.1",
   "docPages": 96,
   "docCategories": 19,
-  "pluginTotal": 35559,
-  "newEvents": 1,
-  "totalEvents": 30,
+  "pluginTotal": 36405,
+  "newEvents": 2,
+  "totalEvents": 32,
   "sources": [
     {
       "id": "npm",
       "name": "npm Registry",
       "status": "ok",
-      "ms": 211,
+      "ms": 305,
       "http": 200,
       "items": 1,
       "note": "v0.2.2-rc.5 · 3 个 tag"
@@ -25,16 +25,16 @@
       "id": "releases",
       "name": "GitHub Releases",
       "status": "ok",
-      "ms": 475,
+      "ms": 651,
       "http": 200,
       "items": 10,
-      "note": "10 条 · 新增 0"
+      "note": "10 条 · 新增 1"
     },
     {
       "id": "docs",
       "name": "官方文档",
       "status": "ok",
-      "ms": 1061,
+      "ms": 1585,
       "http": 200,
       "items": 96,
       "note": "96 页 · 更新 0 · 新增 0"
@@ -43,7 +43,7 @@
       "id": "community",
       "name": "社区议题",
       "status": "ok",
-      "ms": 177,
+      "ms": 279,
       "http": 200,
       "items": 0,
       "note": "0 个议题 · 最近 0 条"
@@ -52,13 +52,18 @@
       "id": "plugins",
       "name": "社区插件",
       "status": "ok",
-      "ms": 452,
+      "ms": 643,
       "http": 200,
       "items": 12,
-      "note": "35559 个插件 · 最近更新 12"
+      "note": "36405 个插件 · 最近更新 12"
     }
   ],
   "changes": [
+    {
+      "type": "release",
+      "title": "GitHub Release · v0.2.3-alpha.3",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3"
+    },
     {
       "type": "community",
       "title": "社区插件雷达：11 个新项目",
@@ -72,12 +77,25 @@
   },
   "additions": [
     {
-      "id": "plugins-2026-11-28-3cb798",
+      "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.3",
+      "type": "release",
+      "title": "GitHub Release · v0.2.3-alpha.3",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+      "date": "2026-11-28T13:16:16Z",
+      "summary": "中文 | English 。 新增功能。 添加语音输入 DeepSeek 云端识别能力。 @LegGasai 。 添加语音朗读插件（实验性），可用 DeepSeek 语音合成朗读已完成的助手回复。 @LegGasai 。 添加 Office 桌面原生预览插件（实验性），可在侧栏或浮窗中预览文档、缩放和选取内容，也可全屏放映幻灯片。 @yudshj 。 添加 IM 即时通讯插件（实验性），可在群聊和私聊中向智能体发起任务并接收回复。 @shigma , @std-microblock 。 插件管理页新增「连接器」标签",
+      "tags": [
+        "release",
+        "预发布"
+      ],
+      "source": "GitHub Releases"
+    },
+    {
+      "id": "plugins-2026-12-01-751ecc",
       "type": "community",
       "title": "社区插件雷达：11 个新项目",
       "url": "https://github.com/topics/dsh-plugin",
-      "date": "2026-11-28T11:01:25.688Z",
-      "summary": "kejixiaoliang/awesome-dsh-plugins、Asheblog/antigravity-dsh-bridge、kikokikoTHU/dsh-issue-tree、chtchenhaitao/dsh-shiguan-memory",
+      "date": "2026-12-01T20:04:50.521Z",
+      "summary": "new-256/dsh-session-cleaner、bit0620/dsh-reading-inbox、ccch1mneyyy/dsh-Go、resec/dsh-openspec-flow",
       "tags": [
         "社区",
         "插件"

@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-28T11:01:25.688Z",
-  "total": 35559,
+  "updatedAt": "2026-12-01T20:04:50.521Z",
+  "total": 36405,
   "featured": [
     {
       "fullName": "morluto/rea",
       "name": "rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 481599,
+      "stars": 485937,
       "language": "TypeScript",
-      "updatedAt": "2026-11-28T11:01:17Z",
+      "updatedAt": "2026-12-01T20:04:30Z",
       "topics": [
         "agent-skills",
         "ai",
@@ -22,9 +22,9 @@
       "name": "deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 288229,
+      "stars": 289686,
       "language": "TypeScript",
-      "updatedAt": "2026-11-28T11:00:57Z",
+      "updatedAt": "2026-12-01T20:04:47Z",
       "topics": [
         "ai-agents",
         "cordis",
@@ -37,9 +37,9 @@
       "name": "open-design",
       "url": "https://github.com/nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "stars": 109947,
+      "stars": 110577,
       "language": "TypeScript",
-      "updatedAt": "2026-11-28T10:46:08Z",
+      "updatedAt": "2026-12-01T19:46:00Z",
       "topics": [
         "agent-skills",
         "ai-design",
@@ -52,9 +52,9 @@
       "name": "archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 101116,
+      "stars": 102113,
       "language": "JavaScript",
-      "updatedAt": "2026-11-28T10:57:52Z",
+      "updatedAt": "2026-12-01T20:02:55Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -67,9 +67,9 @@
       "name": "dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 89558,
+      "stars": 92157,
       "language": "JavaScript",
-      "updatedAt": "2026-11-28T11:00:51Z",
+      "updatedAt": "2026-12-01T19:55:18Z",
       "topics": [
         "ai-agents",
         "deepseek",
@@ -82,9 +82,9 @@
       "name": "last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "stars": 76558,
+      "stars": 78839,
       "language": "Python",
-      "updatedAt": "2026-11-28T10:59:48Z",
+      "updatedAt": "2026-12-01T19:59:05Z",
       "topics": [
         "agent-skills",
         "artificial-intelligence",
@@ -97,9 +97,9 @@
       "name": "Mole",
       "url": "https://github.com/tw93/Mole",
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-      "stars": 76486,
+      "stars": 76815,
       "language": "Shell",
-      "updatedAt": "2026-11-28T10:56:08Z",
+      "updatedAt": "2026-12-01T19:22:23Z",
       "topics": [
         "analyzer",
         "appcleaner",
@@ -112,9 +112,9 @@
       "name": "reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
-      "stars": 46171,
+      "stars": 46271,
       "language": "TypeScript",
-      "updatedAt": "2026-11-28T08:43:13Z",
+      "updatedAt": "2026-12-01T18:56:01Z",
       "topics": [
         "agent-skills",
         "ai",
@@ -127,9 +127,9 @@
       "name": "OpenViking",
       "url": "https://github.com/volcengine/OpenViking",
       "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-      "stars": 42965,
+      "stars": 43104,
       "language": "Python",
-      "updatedAt": "2026-11-28T10:12:43Z",
+      "updatedAt": "2026-12-01T18:44:35Z",
       "topics": [
         "agent-context",
         "agent-memory",
@@ -140,48 +140,48 @@
   ],
   "recent": [
     {
-      "fullName": "kejixiaoliang/awesome-dsh-plugins",
-      "name": "awesome-dsh-plugins",
-      "url": "https://github.com/kejixiaoliang/awesome-dsh-plugins",
-      "description": "DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness.",
-      "stars": 87,
+      "fullName": "new-256/dsh-session-cleaner",
+      "name": "dsh-session-cleaner",
+      "url": "https://github.com/new-256/dsh-session-cleaner",
+      "description": "DSH 会话清理宿主插件：侧边栏原生「移入回收站」+ 回收站管理页 + HTTP API（两级可恢复删除、同名防删错、活跃会话保护）",
+      "stars": 1,
       "language": "JavaScript",
-      "updatedAt": "2026-11-27T18:35:40Z",
+      "updatedAt": "2026-11-28T13:50:17Z",
       "topics": [
-        "agnet",
-        "ai-agents",
-        "awesome",
-        "awesome-list"
+        "deepseek-harness",
+        "dsh-plugin",
+        "session-cleaner",
+        "trash"
       ]
     },
     {
-      "fullName": "Asheblog/antigravity-dsh-bridge",
-      "name": "antigravity-dsh-bridge",
-      "url": "https://github.com/Asheblog/antigravity-dsh-bridge",
-      "description": "Antigravity plugin & local MCP bridge for DeepSeek Harness Desktop — auto-launch, workspace matching, session reuse, and automated code review.",
+      "fullName": "bit0620/dsh-reading-inbox",
+      "name": "dsh-reading-inbox",
+      "url": "https://github.com/bit0620/dsh-reading-inbox",
+      "description": "DeepSeek Harness 的阅读收件箱：网页剪藏、Markdown/HTML 存档、划线批注、标签、全文检索与 reading_* Agent 工具。",
       "stars": 0,
-      "language": "HTML",
-      "updatedAt": "2026-11-28T09:59:52Z",
+      "language": "JavaScript",
+      "updatedAt": "2026-11-29T10:06:03Z",
       "topics": [
-        "antigravity",
-        "code-review",
+        "agent",
+        "annotations",
         "deepseek-harness",
         "dsh-plugin"
       ]
     },
     {
-      "fullName": "kikokikoTHU/dsh-issue-tree",
-      "name": "dsh-issue-tree",
-      "url": "https://github.com/kikokikoTHU/dsh-issue-tree",
-      "description": "Tree-shaped todo and issue tracker for DeepSeek Harness: unlimited nesting, rolled-up progress, human-confirmed completion",
-      "stars": 1,
-      "language": "JavaScript",
-      "updatedAt": "2026-11-28T10:59:07Z",
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "name": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 36125,
+      "language": "Dart",
+      "updatedAt": "2026-12-01T20:03:36Z",
       "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "issue-tracker"
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent"
       ]
     },
     {
@@ -189,9 +189,9 @@
       "name": "rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 481599,
+      "stars": 485937,
       "language": "TypeScript",
-      "updatedAt": "2026-11-28T11:01:17Z",
+      "updatedAt": "2026-12-01T20:04:30Z",
       "topics": [
         "agent-skills",
         "ai",
@@ -200,120 +200,120 @@
       ]
     },
     {
-      "fullName": "chtchenhaitao/dsh-shiguan-memory",
-      "name": "dsh-shiguan-memory",
-      "url": "https://github.com/chtchenhaitao/dsh-shiguan-memory",
-      "description": "Local C++ probabilistic long-term memory for DeepSeek Harness: forgetting-curve compression, semantic clustering, memory-trajectory panel. npm: dsh-shiguan-memory",
+      "fullName": "resec/dsh-openspec-flow",
+      "name": "dsh-openspec-flow",
+      "url": "https://github.com/resec/dsh-openspec-flow",
+      "description": "",
       "stars": 0,
       "language": "JavaScript",
-      "updatedAt": "2026-11-28T10:58:32Z",
+      "updatedAt": "2026-11-26T15:10:06Z",
       "topics": [
-        "dsh-plugin",
-        "long-term-memory",
-        "memory"
+        "dsh-plugin"
       ]
     },
     {
-      "fullName": "RSLN-creator/dsh-focus-island",
-      "name": "dsh-focus-island",
-      "url": "https://github.com/RSLN-creator/dsh-focus-island",
-      "description": "惜时岛：DeepSeek Harness 右上角灵动岛计时与资源面板（被动停留计时 / 自定义任务 / CPU-GPU-内存-温度）",
+      "fullName": "xiaoyuyu6420/dsh-backup",
+      "name": "dsh-backup",
+      "url": "https://github.com/xiaoyuyu6420/dsh-backup",
+      "description": "一条命令备份/恢复/迁移 DSH 全部数据（~/.dsh）：升级前快照、换机迁移（会话/插件/MCP/技能）、会话日志修复、进程外救援、凭据脱敏。One-command backup / restore / migration for DeepSeek Harness.",
+      "stars": 51,
+      "language": "JavaScript",
+      "updatedAt": "2026-11-27T08:34:57Z",
+      "topics": [
+        "backup",
+        "backup-restore",
+        "credential-redaction",
+        "cross-machine-restore"
+      ]
+    },
+    {
+      "fullName": "Buggist/dsh-ui-theme-azure",
+      "name": "dsh-ui-theme-azure",
+      "url": "https://github.com/Buggist/dsh-ui-theme-azure",
+      "description": "azure 蔚蓝主题 · DSH 客户端插件组合包：视觉分区、上下文压缩按钮、插件包拖入安装、文件拖出、图片浏览与动效修复",
+      "stars": 1,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-01T20:02:05Z",
+      "topics": [
+        "azure",
+        "dark-mode",
+        "deepseek-harness",
+        "desktop"
+      ]
+    },
+    {
+      "fullName": "furkancak1r/dsh-composer-plus",
+      "name": "dsh-composer-plus",
+      "url": "https://github.com/furkancak1r/dsh-composer-plus",
+      "description": "Composer Plus for DeepSeek Harness (dsh): git Changes panel, ↑/↓ input history, Shift+Tab /plan, one-click Continue, queue drag-and-drop, deeplinks, Auto Review allow-for-chat, notifications, 11 UI languages, auto-update",
+      "stars": 10,
+      "language": "JavaScript",
+      "updatedAt": "2026-11-30T03:28:16Z",
+      "topics": [
+        "ai-agent",
+        "auto-update",
+        "claude-code",
+        "codex"
+      ]
+    },
+    {
+      "fullName": "Azhu9701/dsh-nearby",
+      "name": "dsh-nearby",
+      "url": "https://github.com/Azhu9701/dsh-nearby",
+      "description": "NextSeat 邻座 — DSH 的面对面分享房间：文件、提示词卡片、技能包，访客零安装。A temporary LAN sharing room for DSH with nearby discovery and optional tunnel.",
       "stars": 0,
       "language": "JavaScript",
-      "updatedAt": "2026-11-28T03:20:27Z",
+      "updatedAt": "2026-11-14T13:59:49Z",
       "topics": [
+        "cloudflare-tunnel",
+        "deepseek-harness",
         "dsh-plugin",
-        "plugin-market"
+        "file-sharing"
       ]
     },
     {
-      "fullName": "nexu-io/opengame",
-      "name": "opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": 2616,
-      "language": "TypeScript",
-      "updatedAt": "2026-11-28T11:01:25Z",
+      "fullName": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "name": "awesome-dsh-plugin",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+      "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
+      "stars": 26016,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-01T19:21:32Z",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code"
-      ]
-    },
-    {
-      "fullName": "abbaababa/dsh-workplan",
-      "name": "dsh-workplan",
-      "url": "https://github.com/abbaababa/dsh-workplan",
-      "description": "给 AI 助手装上「先出计划、再派活、随时看进度」的能力，安全证据对齐 ISO/IEC 15408:2026 结构，一条命令安装 / Plan-first multi-agent orchestration for AI assistants, security evidence aligned with ISO/IEC 15408:2026 structure, one-command install",
-      "stars": 3,
-      "language": "TypeScript",
-      "updatedAt": "2026-11-19T08:04:26Z",
-      "topics": [
-        "codex-plugin",
-        "common-criteria",
+        "awesome",
+        "awesome-list",
         "deepseek-harness",
         "dsh"
       ]
     },
     {
-      "fullName": "Hu9956/DSH-model-controls",
-      "name": "DSH-model-controls",
-      "url": "https://github.com/Hu9956/DSH-model-controls",
-      "description": "切换供应商、模型与思考强度，每个模型各自记住档位。",
-      "stars": 1,
-      "language": "JavaScript",
-      "updatedAt": "2026-10-28T18:42:37Z",
+      "fullName": "JimLiu/open-artifact",
+      "name": "open-artifact",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 865,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-01T17:57:58Z",
       "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "magpie-plugin"
-      ]
-    },
-    {
-      "fullName": "ayuanxx-max/dsh-session-accordion",
-      "name": "dsh-session-accordion",
-      "url": "https://github.com/ayuanxx-max/dsh-session-accordion",
-      "description": "DSH 会话折叠到一行：时间胶囊 + 问题摘要，只保留最近一条展开 · Fold DSH chat turns into one line (time pill + question summary), keep only the latest open. Client plugin, no core patch.",
-      "stars": 4,
-      "language": "JavaScript",
-      "updatedAt": "2026-11-26T08:37:33Z",
-      "topics": [
-        "accordion",
-        "chat-ui",
-        "cordis",
-        "deepseek-harness"
-      ]
-    },
-    {
-      "fullName": "sogeisetsu/subagent-preset-select",
-      "name": "subagent-preset-select",
-      "url": "https://github.com/sogeisetsu/subagent-preset-select",
-      "description": "Adds a Lead Agent preset that lets the main agent assign a different preset to each spawned subagent, plus Worker and Reader teammate presets.",
-      "stars": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-11-28T08:48:38Z",
-      "topics": [
-        "agent-preset",
-        "dsh",
-        "dsh-plugin",
-        "subagent"
-      ]
-    },
-    {
-      "fullName": "unknowbug/RE-Framework",
-      "name": "RE-Framework",
-      "url": "https://github.com/unknowbug/RE-Framework",
-      "description": "Modular engineering methodology framework for AI agents — reverse engineering & software development (core + re-binary / re-code / swe modules).",
-      "stars": 10,
-      "language": "Python",
-      "updatedAt": "2026-11-25T03:38:29Z",
-      "topics": [
-        "agent-framework",
+        "agent-skills",
         "ai-agents",
-        "binary-analysis",
-        "code-analysis"
+        "artifacts",
+        "claude-artifacts"
+      ]
+    },
+    {
+      "fullName": "NightFrost42/dsh-compaction-weave",
+      "name": "dsh-compaction-weave",
+      "url": "https://github.com/NightFrost42/dsh-compaction-weave",
+      "description": "Cache-friendly context compaction for DeepSeek Harness, with requirement retention, task continuity, history retrieval, and retries.",
+      "stars": 80,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-01T12:54:40Z",
+      "topics": [
+        "context-compression",
+        "conversation-history",
+        "deepseek-harness",
+        "dsh-plugin"
       ]
     }
   ]
