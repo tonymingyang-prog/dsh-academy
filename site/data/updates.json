@@ -1,5 +1,30 @@
 [
   {
+    "id": "docs-2026-12-04-d1ffcccd",
+    "type": "docs",
+    "title": "官方文档变动：4 页更新",
+    "url": "https://deepseek-harness.github.io/deepseek-harness/reference/capability-seams.md",
+    "date": "2026-12-04T13:44:18.541Z",
+    "summary": "能力服务、插件配置、会话持久化、Web 访问",
+    "tags": [
+      "文档"
+    ],
+    "source": "官方文档"
+  },
+  {
+    "id": "plugins-2026-12-04-319e52",
+    "type": "community",
+    "title": "社区插件雷达：10 个新项目",
+    "url": "https://github.com/topics/dsh-plugin",
+    "date": "2026-12-04T13:44:18.541Z",
+    "summary": "superdesigndev/treg、hldz-top/dsh-story-weaver、zuoyunlai/dsh-chronicle、tw93/Mole",
+    "tags": [
+      "社区",
+      "插件"
+    ],
+    "source": "GitHub Topics"
+  },
+  {
     "id": "plugins-2026-12-01-751ecc",
     "type": "community",
     "title": "社区插件雷达：11 个新项目",
