@@ -1,22 +1,22 @@
 {
-  "lastRun": "2026-12-04T13:44:18.541Z",
-  "nextRun": "2026-12-07T03:00:00.000Z",
+  "lastRun": "2026-12-07T12:18:32.707Z",
+  "nextRun": "2026-12-10T03:00:00.000Z",
   "schedule": "每 3 天 03:00（本机计划任务）/ GitHub Actions cron",
-  "durationMs": 1846,
-  "status": "degraded",
+  "durationMs": 3856,
+  "status": "ok",
   "version": "0.2.2-rc.5",
   "previousVersion": "0.2.2-rc.1",
   "docPages": 96,
   "docCategories": 19,
-  "pluginTotal": 37064,
+  "pluginTotal": 37666,
   "newEvents": 2,
-  "totalEvents": 34,
+  "totalEvents": 36,
   "sources": [
     {
       "id": "npm",
       "name": "npm Registry",
       "status": "ok",
-      "ms": 219,
+      "ms": 299,
       "http": 200,
       "items": 1,
       "note": "v0.2.2-rc.5 · 3 个 tag"
@@ -25,25 +25,25 @@
       "id": "releases",
       "name": "GitHub Releases",
       "status": "ok",
-      "ms": 265,
+      "ms": 541,
       "http": 200,
       "items": 10,
-      "note": "10 条 · 新增 0"
+      "note": "10 条 · 新增 1"
     },
     {
       "id": "docs",
       "name": "官方文档",
       "status": "ok",
-      "ms": 642,
+      "ms": 1837,
       "http": 200,
       "items": 96,
-      "note": "96 页 · 更新 4 · 新增 0"
+      "note": "96 页 · 更新 0 · 新增 0"
     },
     {
       "id": "community",
       "name": "社区议题",
       "status": "ok",
-      "ms": 207,
+      "ms": 173,
       "http": 200,
       "items": 0,
       "note": "0 个议题 · 最近 0 条"
@@ -51,18 +51,18 @@
     {
       "id": "plugins",
       "name": "社区插件",
-      "status": "degraded",
-      "ms": 489,
+      "status": "ok",
+      "ms": 732,
       "http": 200,
       "items": 12,
-      "note": "37064 个插件 · 最近更新 12"
+      "note": "37666 个插件 · 最近更新 12"
     }
   ],
   "changes": [
     {
-      "type": "docs",
-      "title": "官方文档变动：4 页更新",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/capability-seams.md"
+      "type": "release",
+      "title": "GitHub Release · v0.2.3-alpha.4",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4"
     },
     {
       "type": "community",
@@ -80,7 +80,7 @@
       "id": "npm",
       "name": "npm Registry",
       "status": "ok",
-      "ms": 219,
+      "ms": 299,
       "http": 200,
       "items": 1,
       "note": "v0.2.2-rc.5 · 3 个 tag"
@@ -89,25 +89,25 @@
       "id": "releases",
       "name": "GitHub Releases",
       "status": "ok",
-      "ms": 265,
+      "ms": 541,
       "http": 200,
       "items": 10,
-      "note": "10 条 · 新增 0"
+      "note": "10 条 · 新增 1"
     },
     {
       "id": "docs",
       "name": "官方文档",
       "status": "ok",
-      "ms": 642,
+      "ms": 1837,
       "http": 200,
       "items": 96,
-      "note": "96 页 · 更新 4 · 新增 0"
+      "note": "96 页 · 更新 0 · 新增 0"
     },
     {
       "id": "community",
       "name": "社区议题",
       "status": "ok",
-      "ms": 207,
+      "ms": 173,
       "http": 200,
       "items": 0,
       "note": "0 个议题 · 最近 0 条"
@@ -115,33 +115,34 @@
     {
       "id": "plugins",
       "name": "社区插件",
-      "status": "degraded",
-      "ms": 489,
+      "status": "ok",
+      "ms": 732,
       "http": 200,
       "items": 12,
-      "note": "37064 个插件 · 最近更新 12"
+      "note": "37666 个插件 · 最近更新 12"
     }
   ],
   "additions": [
     {
-      "id": "docs-2026-12-04-d1ffcccd",
-      "type": "docs",
-      "title": "官方文档变动：4 页更新",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/capability-seams.md",
-      "date": "2026-12-04T13:44:18.541Z",
-      "summary": "能力服务、插件配置、会话持久化、Web 访问",
+      "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.4",
+      "type": "release",
+      "title": "GitHub Release · v0.2.3-alpha.4",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+      "date": "2026-12-05T14:38:03Z",
+      "summary": "中文 | English 。 新增功能。 新增 Environment 插件（实验性），可通过 SSH 让工具（文件读写、搜索、Shell 与程序化调用）在远端主机上遵循沙箱策略运行。 @turtle2099 , @turtle1999 。 新增会话续跑插件（实验性），可在重启后自动或显式确认被中断需要继续的会话。 @turtle2099 , @CreatixChu , @LegGasai , @imccyu , @tianyicui , @turtle1999 。 体验优化。 工作区菜单新增“归档所有会话”，可一",
       "tags": [
-        "文档"
+        "release",
+        "预发布"
       ],
-      "source": "官方文档"
+      "source": "GitHub Releases"
     },
     {
-      "id": "plugins-2026-12-04-319e52",
+      "id": "plugins-2026-12-07-e43056",
       "type": "community",
       "title": "社区插件雷达：10 个新项目",
       "url": "https://github.com/topics/dsh-plugin",
-      "date": "2026-12-04T13:44:18.541Z",
-      "summary": "superdesigndev/treg、hldz-top/dsh-story-weaver、zuoyunlai/dsh-chronicle、tw93/Mole",
+      "date": "2026-12-07T12:18:32.707Z",
+      "summary": "huasheng-labs/dsh-huasheng、wefio/dsh-cache-miss、qianhaoq/dota2.ai、TheTouYu/dsh-forge-pack",
       "tags": [
         "社区",
         "插件"
