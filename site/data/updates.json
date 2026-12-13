@@ -1,5 +1,56 @@
 [
   {
+    "id": "docs-2026-12-13-fdbf9578",
+    "type": "docs",
+    "title": "官方文档变动：60 页更新 · 3 页新增",
+    "url": "https://deepseek-harness.github.io/deepseek-harness/guide/quickstart.md",
+    "date": "2026-12-13T16:48:02.850Z",
+    "summary": "使用 Web UI、配置模型、Python、会话内提醒、LLM 适配器、持久化 Harness 插件 等",
+    "tags": [
+      "文档"
+    ],
+    "source": "官方文档"
+  },
+  {
+    "id": "plugins-2026-12-13-74e590",
+    "type": "community",
+    "title": "社区插件雷达：11 个新项目",
+    "url": "https://github.com/topics/dsh-plugin",
+    "date": "2026-12-13T16:48:02.850Z",
+    "summary": "PerryLink/dsh-reach、PerryLink/dsh-primer、Raysnows/dsh-vendor-quick-switch、Administrator-Y/dsh-workbench-plus",
+    "tags": [
+      "社区",
+      "插件"
+    ],
+    "source": "GitHub Topics"
+  },
+  {
+    "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.1",
+    "type": "release",
+    "title": "GitHub Release · v0.3.0-rc.1",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+    "date": "2026-12-12T12:10:04Z",
+    "summary": "中文 | English 。 作为 0.3.0 系列的首个候选版本，本版本汇总了自 v0.2.2-rc.5 以来的主要用户和开发者相关变更。。 新增功能。 新增代码审阅页面：可集中查看和处理本人相关的 PR，页面内可打开会话与智能体协作审阅，单个变更请求也可在右侧边栏标签中打开。 @LegGasai , @shigma , @imccyu , @turtle2099 , @ZiyaZhang 。 新增安装和管理 MCP 与 CLI 连接器能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉",
+    "tags": [
+      "release",
+      "预发布"
+    ],
+    "source": "GitHub Releases"
+  },
+  {
+    "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-alpha.1",
+    "type": "release",
+    "title": "GitHub Release · v0.3.0-alpha.1",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
+    "date": "2026-12-12T09:18:12Z",
+    "summary": "中文 | English 。 新增功能。 支持导入已登录的 DeepSeek 账号的 DeepSeek 会话，并提供 \"聊天模式\" 对话体验，详见 导入 DeepSeek 对话指南 。 @LegGasai 。 支持在设置的远程连接中查看和管理已登录设备与在线状态。 @EricMoin 。 体验优化。 统一会话面板进信息呈现结构，支持自动折叠、悬停详情与停止操作，同时优化会话岛进行中状态效果。 @Tuyixiang 。 改进代码评审：评论跟随代码行定位，评审列表支持条件筛选，优化移动端布局。 @LegGasai , ",
+    "tags": [
+      "release",
+      "预发布"
+    ],
+    "source": "GitHub Releases"
+  },
+  {
     "id": "plugins-2026-12-10-e51188",
     "type": "community",
     "title": "社区插件雷达：9 个新项目",

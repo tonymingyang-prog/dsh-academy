@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:25:20.767Z",
+  "updatedAt": "2026-12-13T16:48:02.850Z",
   "pages": [
     {
       "title": "定时提醒",
@@ -142,6 +142,11 @@
       "category": "集成"
     },
     {
+      "title": "贡献系统消息",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/contributing-system-messages.md",
+      "category": "开发手册"
+    },
+    {
       "title": "扩展模式",
       "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/extension-cookbook.md",
       "category": "开发手册"
@@ -272,6 +277,11 @@
       "category": "平台与接入"
     },
     {
+      "title": "导入 DeepSeek 对话",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import.md",
+      "category": "入门"
+    },
+    {
       "title": "公开部署",
       "url": "https://deepseek-harness.github.io/deepseek-harness/guide/public-deployments.md",
       "category": "入门"
@@ -394,6 +404,11 @@
     {
       "title": "会话内提醒",
       "url": "https://deepseek-harness.github.io/deepseek-harness/guide/schedule.md",
+      "category": "自动化"
+    },
+    {
+      "title": "跨会话消息",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/session-control.md",
       "category": "自动化"
     },
     {

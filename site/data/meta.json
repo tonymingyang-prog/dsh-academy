@@ -1,22 +1,22 @@
 {
-  "lastRun": "2026-12-10T17:25:20.767Z",
-  "nextRun": "2026-12-13T03:00:00.000Z",
+  "lastRun": "2026-12-13T16:48:02.850Z",
+  "nextRun": "2026-12-16T03:00:00.000Z",
   "schedule": "每 3 天 03:00（本机计划任务）/ GitHub Actions cron",
-  "durationMs": 2998,
+  "durationMs": 3020,
   "status": "ok",
   "version": "0.2.2-rc.5",
   "previousVersion": "0.2.2-rc.1",
-  "docPages": 96,
+  "docPages": 99,
   "docCategories": 19,
-  "pluginTotal": 38294,
-  "newEvents": 1,
-  "totalEvents": 37,
+  "pluginTotal": 38886,
+  "newEvents": 4,
+  "totalEvents": 41,
   "sources": [
     {
       "id": "npm",
       "name": "npm Registry",
       "status": "ok",
-      "ms": 248,
+      "ms": 186,
       "http": 200,
       "items": 1,
       "note": "v0.2.2-rc.5 · 3 个 tag"
@@ -25,25 +25,25 @@
       "id": "releases",
       "name": "GitHub Releases",
       "status": "ok",
-      "ms": 588,
+      "ms": 416,
       "http": 200,
       "items": 10,
-      "note": "10 条 · 新增 0"
+      "note": "10 条 · 新增 2"
     },
     {
       "id": "docs",
       "name": "官方文档",
       "status": "ok",
-      "ms": 1323,
+      "ms": 1686,
       "http": 200,
-      "items": 96,
-      "note": "96 页 · 更新 0 · 新增 0"
+      "items": 99,
+      "note": "99 页 · 更新 60 · 新增 3"
     },
     {
       "id": "community",
       "name": "社区议题",
       "status": "ok",
-      "ms": 279,
+      "ms": 192,
       "http": 200,
       "items": 0,
       "note": "0 个议题 · 最近 0 条"
@@ -52,16 +52,31 @@
       "id": "plugins",
       "name": "社区插件",
       "status": "ok",
-      "ms": 535,
+      "ms": 364,
       "http": 200,
       "items": 12,
-      "note": "38294 个插件 · 最近更新 12"
+      "note": "38886 个插件 · 最近更新 12"
     }
   ],
   "changes": [
     {
+      "type": "release",
+      "title": "GitHub Release · v0.3.0-rc.1",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1"
+    },
+    {
+      "type": "release",
+      "title": "GitHub Release · v0.3.0-alpha.1",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1"
+    },
+    {
+      "type": "docs",
+      "title": "官方文档变动：60 页更新 · 3 页新增",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/quickstart.md"
+    },
+    {
       "type": "community",
-      "title": "社区插件雷达：9 个新项目",
+      "title": "社区插件雷达：11 个新项目",
       "url": "https://github.com/topics/dsh-plugin"
     }
   ],
