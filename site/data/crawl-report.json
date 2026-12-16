@@ -1,31 +1,31 @@
 {
-  "lastRun": "2026-12-13T16:48:02.850Z",
-  "nextRun": "2026-12-16T03:00:00.000Z",
+  "lastRun": "2026-12-16T13:48:48.260Z",
+  "nextRun": "2026-12-19T03:00:00.000Z",
   "schedule": "每 3 天 03:00（本机计划任务）/ GitHub Actions cron",
-  "durationMs": 3020,
+  "durationMs": 5808,
   "status": "ok",
-  "version": "0.2.2-rc.5",
-  "previousVersion": "0.2.2-rc.1",
-  "docPages": 99,
+  "version": "0.3.0-rc.3",
+  "previousVersion": "0.2.2-rc.5",
+  "docPages": 102,
   "docCategories": 19,
-  "pluginTotal": 38886,
-  "newEvents": 4,
-  "totalEvents": 41,
+  "pluginTotal": 39810,
+  "newEvents": 5,
+  "totalEvents": 46,
   "sources": [
     {
       "id": "npm",
       "name": "npm Registry",
       "status": "ok",
-      "ms": 186,
+      "ms": 326,
       "http": 200,
       "items": 1,
-      "note": "v0.2.2-rc.5 · 3 个 tag"
+      "note": "v0.3.0-rc.3 · 3 个 tag"
     },
     {
       "id": "releases",
       "name": "GitHub Releases",
       "status": "ok",
-      "ms": 416,
+      "ms": 2211,
       "http": 200,
       "items": 10,
       "note": "10 条 · 新增 2"
@@ -34,16 +34,16 @@
       "id": "docs",
       "name": "官方文档",
       "status": "ok",
-      "ms": 1686,
+      "ms": 1825,
       "http": 200,
-      "items": 99,
-      "note": "99 页 · 更新 60 · 新增 3"
+      "items": 102,
+      "note": "102 页 · 更新 38 · 新增 3"
     },
     {
       "id": "community",
       "name": "社区议题",
       "status": "ok",
-      "ms": 192,
+      "ms": 422,
       "http": 200,
       "items": 0,
       "note": "0 个议题 · 最近 0 条"
@@ -52,31 +52,36 @@
       "id": "plugins",
       "name": "社区插件",
       "status": "ok",
-      "ms": 364,
+      "ms": 694,
       "http": 200,
       "items": 12,
-      "note": "38886 个插件 · 最近更新 12"
+      "note": "39810 个插件 · 最近更新 12"
     }
   ],
   "changes": [
     {
       "type": "release",
-      "title": "GitHub Release · v0.3.0-rc.1",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1"
+      "title": "npm 发布 @deepseek-ai/dsh 0.3.0-rc.3",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.3"
     },
     {
       "type": "release",
-      "title": "GitHub Release · v0.3.0-alpha.1",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1"
+      "title": "GitHub Release · v0.3.0-rc.3",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3"
+    },
+    {
+      "type": "release",
+      "title": "GitHub Release · v0.3.0-rc.2",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2"
     },
     {
       "type": "docs",
-      "title": "官方文档变动：60 页更新 · 3 页新增",
+      "title": "官方文档变动：38 页更新 · 3 页新增",
       "url": "https://deepseek-harness.github.io/deepseek-harness/guide/quickstart.md"
     },
     {
       "type": "community",
-      "title": "社区插件雷达：11 个新项目",
+      "title": "社区插件雷达：12 个新项目",
       "url": "https://github.com/topics/dsh-plugin"
     }
   ],
@@ -90,16 +95,16 @@
       "id": "npm",
       "name": "npm Registry",
       "status": "ok",
-      "ms": 186,
+      "ms": 326,
       "http": 200,
       "items": 1,
-      "note": "v0.2.2-rc.5 · 3 个 tag"
+      "note": "v0.3.0-rc.3 · 3 个 tag"
     },
     {
       "id": "releases",
       "name": "GitHub Releases",
       "status": "ok",
-      "ms": 416,
+      "ms": 2211,
       "http": 200,
       "items": 10,
       "note": "10 条 · 新增 2"
@@ -108,16 +113,16 @@
       "id": "docs",
       "name": "官方文档",
       "status": "ok",
-      "ms": 1686,
+      "ms": 1825,
       "http": 200,
-      "items": 99,
-      "note": "99 页 · 更新 60 · 新增 3"
+      "items": 102,
+      "note": "102 页 · 更新 38 · 新增 3"
     },
     {
       "id": "community",
       "name": "社区议题",
       "status": "ok",
-      "ms": 192,
+      "ms": 422,
       "http": 200,
       "items": 0,
       "note": "0 个议题 · 最近 0 条"
@@ -126,20 +131,33 @@
       "id": "plugins",
       "name": "社区插件",
       "status": "ok",
-      "ms": 364,
+      "ms": 694,
       "http": 200,
       "items": 12,
-      "note": "38886 个插件 · 最近更新 12"
+      "note": "39810 个插件 · 最近更新 12"
     }
   ],
   "additions": [
     {
-      "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.1",
+      "id": "npm-0.3.0-rc.3",
       "type": "release",
-      "title": "GitHub Release · v0.3.0-rc.1",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
-      "date": "2026-12-12T12:10:04Z",
-      "summary": "中文 | English 。 作为 0.3.0 系列的首个候选版本，本版本汇总了自 v0.2.2-rc.5 以来的主要用户和开发者相关变更。。 新增功能。 新增代码审阅页面：可集中查看和处理本人相关的 PR，页面内可打开会话与智能体协作审阅，单个变更请求也可在右侧边栏标签中打开。 @LegGasai , @shigma , @imccyu , @turtle2099 , @ZiyaZhang 。 新增安装和管理 MCP 与 CLI 连接器能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉",
+      "title": "npm 发布 @deepseek-ai/dsh 0.3.0-rc.3",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.3",
+      "date": "2026-12-16T13:48:48.000Z",
+      "summary": "dsh CLI: profile launch, plugin management, and configuration inspection",
+      "tags": [
+        "npm",
+        "latest"
+      ],
+      "source": "npm Registry"
+    },
+    {
+      "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.3",
+      "type": "release",
+      "title": "GitHub Release · v0.3.0-rc.3",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
+      "date": "2026-12-16T08:23:14Z",
+      "summary": "中文 | English 。 新增功能。 默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang , @CreatixChu 。 体验优化。 优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu , @yudshj 。 问题修复。 修复聊天模式在启用插件时会额外带入非预期工具的问题 @LegGasai 。 修复 macOS 上 CUA 窗口截图可能选中虚拟指针或流光提示面板的问题 @yudshj 。 修复 Windows",
       "tags": [
         "release",
         "预发布"
@@ -147,12 +165,12 @@
       "source": "GitHub Releases"
     },
     {
-      "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-alpha.1",
+      "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.2",
       "type": "release",
-      "title": "GitHub Release · v0.3.0-alpha.1",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
-      "date": "2026-12-12T09:18:12Z",
-      "summary": "中文 | English 。 新增功能。 支持导入已登录的 DeepSeek 账号的 DeepSeek 会话，并提供 \"聊天模式\" 对话体验，详见 导入 DeepSeek 对话指南 。 @LegGasai 。 支持在设置的远程连接中查看和管理已登录设备与在线状态。 @EricMoin 。 体验优化。 统一会话面板进信息呈现结构，支持自动折叠、悬停详情与停止操作，同时优化会话岛进行中状态效果。 @Tuyixiang 。 改进代码评审：评论跟随代码行定位，评审列表支持条件筛选，优化移动端布局。 @LegGasai , ",
+      "title": "GitHub Release · v0.3.0-rc.2",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
+      "date": "2026-12-14T08:56:12Z",
+      "summary": "中文 | English 。 新增功能。 自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 @CreatixChu , @Tuyixiang , @Dudu-0223 , @he-yufeng 。 问题修复。 针对经 NPM 发布的 Computer Use 辅助程序进行签名。 @yudshj 。 兼容旧版 profile 中弃用的 agents 配置导启动失败的问题。 @Dudu-0223 。 修复会话面板中展开行为可能非预期的问题。 @Tuyixiang 。 其他变更。 提供 c",
       "tags": [
         "release",
         "预发布"
@@ -160,24 +178,24 @@
       "source": "GitHub Releases"
     },
     {
-      "id": "docs-2026-12-13-fdbf9578",
+      "id": "docs-2026-12-16-4b259ded",
       "type": "docs",
-      "title": "官方文档变动：60 页更新 · 3 页新增",
+      "title": "官方文档变动：38 页更新 · 3 页新增",
       "url": "https://deepseek-harness.github.io/deepseek-harness/guide/quickstart.md",
-      "date": "2026-12-13T16:48:02.850Z",
-      "summary": "使用 Web UI、配置模型、Python、会话内提醒、LLM 适配器、持久化 Harness 插件 等",
+      "date": "2026-12-16T13:48:48.260Z",
+      "summary": "使用 Web UI、插件索引、架构、能力服务、API Gateway、Context 等",
       "tags": [
         "文档"
       ],
       "source": "官方文档"
     },
     {
-      "id": "plugins-2026-12-13-74e590",
+      "id": "plugins-2026-12-16-832a3d",
       "type": "community",
-      "title": "社区插件雷达：11 个新项目",
+      "title": "社区插件雷达：12 个新项目",
       "url": "https://github.com/topics/dsh-plugin",
-      "date": "2026-12-13T16:48:02.850Z",
-      "summary": "PerryLink/dsh-reach、PerryLink/dsh-primer、Raysnows/dsh-vendor-quick-switch、Administrator-Y/dsh-workbench-plus",
+      "date": "2026-12-16T13:48:48.260Z",
+      "summary": "miorin-chan/dsh-acp-agents、morluto/rea、In-clude/dsh-lyrics-pa、THao712/dsh-session-cleaner",
       "tags": [
         "社区",
         "插件"

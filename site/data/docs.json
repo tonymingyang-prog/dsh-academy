@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:48:02.850Z",
+  "updatedAt": "2026-12-16T13:48:48.260Z",
   "pages": [
     {
       "title": "定时提醒",
@@ -139,6 +139,11 @@
     {
       "title": "记忆 MCP",
       "url": "https://deepseek-harness.github.io/deepseek-harness/guide/mcp-memory.md",
+      "category": "集成"
+    },
+    {
+      "title": "自动电脑操作 MCP",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/computer-use-mcp.md",
       "category": "集成"
     },
     {
@@ -377,6 +382,11 @@
       "category": "执行与工具"
     },
     {
+      "title": "自动电脑操作",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/computer-use.md",
+      "category": "执行与工具"
+    },
+    {
       "title": "Bash 执行",
       "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/shell.md",
       "category": "执行与工具"
@@ -409,6 +419,11 @@
     {
       "title": "跨会话消息",
       "url": "https://deepseek-harness.github.io/deepseek-harness/guide/session-control.md",
+      "category": "自动化"
+    },
+    {
+      "title": "自动电脑操作",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/computer-use.md",
       "category": "自动化"
     },
     {
