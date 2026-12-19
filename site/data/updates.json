@@ -1,5 +1,44 @@
 [
   {
+    "id": "npm-0.3.0-rc.4",
+    "type": "release",
+    "title": "npm 发布 @deepseek-ai/dsh 0.3.0-rc.4",
+    "url": "https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.4",
+    "date": "2026-12-19T08:45:12.000Z",
+    "summary": "dsh CLI: profile launch, plugin management, and configuration inspection",
+    "tags": [
+      "npm",
+      "latest"
+    ],
+    "source": "npm Registry"
+  },
+  {
+    "id": "plugins-2026-12-19-896417",
+    "type": "community",
+    "title": "社区插件雷达：11 个新项目",
+    "url": "https://github.com/topics/dsh-plugin",
+    "date": "2026-12-19T08:45:11.893Z",
+    "summary": "kejixiaoliang/awesome-dsh-plugins、Azhu9701/dsh-caileme、swizardlv/dsh-plugin-intelligent-ui、lizhijie429/dsh-root-temp-guard",
+    "tags": [
+      "社区",
+      "插件"
+    ],
+    "source": "GitHub Topics"
+  },
+  {
+    "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.4",
+    "type": "release",
+    "title": "GitHub Release · v0.3.0-rc.4",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+    "date": "2026-12-17T11:52:56Z",
+    "summary": "中文 | English 。 体验优化。 优化 Bash 工具的参数兼容性，执行时支持省略 description 参数直接运行命令。 @koalazf99 。 Improvements。 Improve Bash tool parameter compatibility so commands run directly when description is omitted at execution time. by @koalazf99 。 Full Changelog: dsh-v0.3.0-rc.3...d",
+    "tags": [
+      "release",
+      "预发布"
+    ],
+    "source": "GitHub Releases"
+  },
+  {
     "id": "docs-2026-12-16-4b259ded",
     "type": "docs",
     "title": "官方文档变动：38 页更新 · 3 页新增",
