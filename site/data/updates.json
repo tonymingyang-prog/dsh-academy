@@ -1,5 +1,18 @@
 [
   {
+    "id": "plugins-2026-12-22-62f4dd",
+    "type": "community",
+    "title": "社区插件雷达：12 个新项目",
+    "url": "https://github.com/topics/dsh-plugin",
+    "date": "2026-12-22T09:39:34.812Z",
+    "summary": "Silicon-Based-Latent-Space/dsh-enhance-silicon-based、fanmao87/dsh-followup、yhhhh0914thu/dsh-progress-mail、floohubAI/worklog",
+    "tags": [
+      "社区",
+      "插件"
+    ],
+    "source": "GitHub Topics"
+  },
+  {
     "id": "npm-0.3.0-rc.4",
     "type": "release",
     "title": "npm 发布 @deepseek-ai/dsh 0.3.0-rc.4",
