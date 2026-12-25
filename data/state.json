@@ -1,6 +1,24 @@
 {
   "released": [],
   "docs": {
+    "https://deepseek-harness.github.io/deepseek-harness/guide/desktop-uninstall-cleanup.md": {
+      "title": "卸载 DSH 桌面端",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/desktop-uninstall-cleanup.md",
+      "category": "入门",
+      "hash": "bdd7903dfe10de7f3d091c8d1ead2987a38c1e7d1c294ab166593ede24098dd0",
+      "etag": "W/\"6b1fad0c-aa3\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/guide/network-proxy.md": {
+      "title": "网络代理",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/network-proxy.md",
+      "category": "入门",
+      "hash": "8b09b36c1950dabfe7604222bc7d8bdaf175badf6249ae1ff89a04e900396e58",
+      "etag": "W/\"6b1fad0c-16c1\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
     "https://deepseek-harness.github.io/deepseek-harness/guide/providers.md": {
       "title": "配置模型",
       "url": "https://deepseek-harness.github.io/deepseek-harness/guide/providers.md",
@@ -19,57 +37,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/guide/network-proxy.md": {
-      "title": "网络代理",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/network-proxy.md",
-      "category": "入门",
-      "hash": "8b09b36c1950dabfe7604222bc7d8bdaf175badf6249ae1ff89a04e900396e58",
-      "etag": "W/\"6b1fad0c-16c1\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/guide/desktop-uninstall-cleanup.md": {
-      "title": "卸载 DSH 桌面端",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/desktop-uninstall-cleanup.md",
-      "category": "入门",
-      "hash": "bdd7903dfe10de7f3d091c8d1ead2987a38c1e7d1c294ab166593ede24098dd0",
-      "etag": "W/\"6b1fad0c-aa3\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/guide/github-review.md": {
-      "title": "GitHub 评审会话",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/github-review.md",
-      "category": "自动化",
-      "hash": "af4a2dd71e065a4ee607e50695b5a0f3adf7e9d658ad57ed23589a74df953695",
-      "etag": "W/\"6b1fad0c-11e6\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
     "https://deepseek-harness.github.io/deepseek-harness/guide/quickstart.md": {
       "title": "使用 Web UI",
       "url": "https://deepseek-harness.github.io/deepseek-harness/guide/quickstart.md",
       "category": "入门",
       "hash": "0d907f63e43c5e72ad9a780414fd35bd90f18c461417c0d14845769d27e55e39",
       "etag": "W/\"6b1fad0c-67c\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/guide/session-control.md": {
-      "title": "跨会话消息",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/session-control.md",
-      "category": "自动化",
-      "hash": "76759c6224beccc5443e222a677e77e8f2606b2e31136a515dfdaf4b3917d9f8",
-      "etag": "W/\"6b1fad0c-10b6\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import.md": {
-      "title": "导入 DeepSeek 对话",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import.md",
-      "category": "入门",
-      "hash": "9a57aa559a106e414344bf1d813d2645dca70faba6e81e2c37d5cc3bb0f6c7aa",
-      "etag": "W/\"6b1fad0c-1919\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -91,21 +64,21 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market.md": {
-      "title": "插件索引",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market.md",
-      "category": "集成",
-      "hash": "09fac1d5b5854ba3d9fdc5e49061f5ff1513aade71040108f7425a742f7c9237",
-      "etag": "W/\"6b1fad0c-2a05\"",
+    "https://deepseek-harness.github.io/deepseek-harness/guide/github-review.md": {
+      "title": "GitHub 评审会话",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/github-review.md",
+      "category": "自动化",
+      "hash": "af4a2dd71e065a4ee607e50695b5a0f3adf7e9d658ad57ed23589a74df953695",
+      "etag": "W/\"6b1fad0c-11e6\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/guide/computer-use-mcp.md": {
-      "title": "自动电脑操作 MCP",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/computer-use-mcp.md",
-      "category": "集成",
-      "hash": "efc14a11910181cc9746d08282bf2b5b8934debc37a27f352010056464515bac",
-      "etag": "W/\"6b1fad0c-1871\"",
+    "https://deepseek-harness.github.io/deepseek-harness/guide/session-control.md": {
+      "title": "跨会话消息",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/session-control.md",
+      "category": "自动化",
+      "hash": "76759c6224beccc5443e222a677e77e8f2606b2e31136a515dfdaf4b3917d9f8",
+      "etag": "W/\"6b1fad0c-10b6\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -127,12 +100,57 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
+    "https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import.md": {
+      "title": "导入 DeepSeek 对话",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import.md",
+      "category": "入门",
+      "hash": "9a57aa559a106e414344bf1d813d2645dca70faba6e81e2c37d5cc3bb0f6c7aa",
+      "etag": "W/\"6b1fad0c-1919\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market.md": {
+      "title": "插件索引",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market.md",
+      "category": "集成",
+      "hash": "09fac1d5b5854ba3d9fdc5e49061f5ff1513aade71040108f7425a742f7c9237",
+      "etag": "W/\"6b1fad0c-2a05\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
     "https://deepseek-harness.github.io/deepseek-harness/develop/basic/index.md": {
       "title": "第一个 Harness 插件",
       "url": "https://deepseek-harness.github.io/deepseek-harness/develop/basic/index.md",
       "category": "基础",
       "hash": "e4887e5703c05a06e1cd28d9fafe4bf789e728f851b60e116627971c6e6ec48a",
       "etag": "W/\"6b1fad0c-ef4\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/develop/basic/tool.md": {
+      "title": "开发一个 Tool",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/basic/tool.md",
+      "category": "基础",
+      "hash": "8224fdbc979a7872d7f4572ae3538280d1a4ef248e7b9626f25eb581863d194f",
+      "etag": "W/\"6b1fad0c-6dd\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/develop/basic/config.md": {
+      "title": "插件配置",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/basic/config.md",
+      "category": "基础",
+      "hash": "8f1fbe66130a056239045ba51c05d6a62775ae6c2918f53c97c0fb986fc46d49",
+      "etag": "W/\"6b1fad0c-c0e\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/guide/computer-use-mcp.md": {
+      "title": "自动电脑操作 MCP",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/guide/computer-use-mcp.md",
+      "category": "集成",
+      "hash": "efc14a11910181cc9746d08282bf2b5b8934debc37a27f352010056464515bac",
+      "etag": "W/\"6b1fad0c-1871\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -154,6 +172,24 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
+    "https://deepseek-harness.github.io/deepseek-harness/develop/basic/publish.md": {
+      "title": "打包与安装插件",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/basic/publish.md",
+      "category": "基础",
+      "hash": "cbe34fdf4b622294540cbffc92a0509e1acef99a4cc2fca8a38bde81ff4e9ca4",
+      "etag": "W/\"6b1fad0c-2c34\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/develop/framework/events.md": {
+      "title": "事件系统",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/framework/events.md",
+      "category": "框架能力",
+      "hash": "d1ee6fd5518febd90c089168304cccafd572962eb80dec513c853c63326327d8",
+      "etag": "W/\"6b1fad0c-f86\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
     "https://deepseek-harness.github.io/deepseek-harness/develop/practice/index.md": {
       "title": "能力的三层拆分",
       "url": "https://deepseek-harness.github.io/deepseek-harness/develop/practice/index.md",
@@ -172,75 +208,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/develop/basic/config.md": {
-      "title": "插件配置",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/basic/config.md",
-      "category": "基础",
-      "hash": "8f1fbe66130a056239045ba51c05d6a62775ae6c2918f53c97c0fb986fc46d49",
-      "etag": "W/\"6b1fad0c-c0e\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/develop/basic/tool.md": {
-      "title": "开发一个 Tool",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/basic/tool.md",
-      "category": "基础",
-      "hash": "8224fdbc979a7872d7f4572ae3538280d1a4ef248e7b9626f25eb581863d194f",
-      "etag": "W/\"6b1fad0c-6dd\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/develop/basic/publish.md": {
-      "title": "打包与安装插件",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/basic/publish.md",
-      "category": "基础",
-      "hash": "cbe34fdf4b622294540cbffc92a0509e1acef99a4cc2fca8a38bde81ff4e9ca4",
-      "etag": "W/\"6b1fad0c-2c34\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
     "https://deepseek-harness.github.io/deepseek-harness/develop/practice/dynamic-cordis.md": {
       "title": "持久化 Harness 插件",
       "url": "https://deepseek-harness.github.io/deepseek-harness/develop/practice/dynamic-cordis.md",
       "category": "实战",
       "hash": "67bd131e94fa1cd07abe88237edf29951daf199b2bee25ca436a52aee6f8eee0",
       "etag": "W/\"6b1fad0c-5ba\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/03-services.md": {
-      "title": "3. 服务",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/03-services.md",
-      "category": "Cordis 框架教程",
-      "hash": "fed0ad034e9a175c7f89780a9482fab51d27ba64576981ccaf9a64b958bc8c1b",
-      "etag": "W/\"6b1fad0c-fb3\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/04-events.md": {
-      "title": "4. 事件",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/04-events.md",
-      "category": "Cordis 框架教程",
-      "hash": "4a5596e902146f99413d262e5a70961ebf6bcc79bfae6bcc68bb40023b52319f",
-      "etag": "W/\"6b1fad0c-1523\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/develop/framework/events.md": {
-      "title": "事件系统",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/framework/events.md",
-      "category": "框架能力",
-      "hash": "d1ee6fd5518febd90c089168304cccafd572962eb80dec513c853c63326327d8",
-      "etag": "W/\"6b1fad0c-f86\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/index.md": {
-      "title": "总览",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/index.md",
-      "category": "Cordis 框架教程",
-      "hash": "f27622c616d2bd8fc9e58f6d49562b0bbc6d8376c47972f92ab82f0264c1f80c",
-      "etag": "W/\"6b1fad0c-10a9\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -253,12 +226,21 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/06-composition-and-hmr.md": {
-      "title": "6. 组合与热重载",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/06-composition-and-hmr.md",
+    "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/index.md": {
+      "title": "总览",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/index.md",
       "category": "Cordis 框架教程",
-      "hash": "c6885f9955b4d66ca26804442cdd723900ac5a6bba784f0f041f8ceb2931e300",
-      "etag": "W/\"6b1fad0c-1321\"",
+      "hash": "f27622c616d2bd8fc9e58f6d49562b0bbc6d8376c47972f92ab82f0264c1f80c",
+      "etag": "W/\"6b1fad0c-10a9\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/03-services.md": {
+      "title": "3. 服务",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/03-services.md",
+      "category": "Cordis 框架教程",
+      "hash": "fed0ad034e9a175c7f89780a9482fab51d27ba64576981ccaf9a64b958bc8c1b",
+      "etag": "W/\"6b1fad0c-fb3\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -280,39 +262,30 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
+    "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/06-composition-and-hmr.md": {
+      "title": "6. 组合与热重载",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/06-composition-and-hmr.md",
+      "category": "Cordis 框架教程",
+      "hash": "c6885f9955b4d66ca26804442cdd723900ac5a6bba784f0f041f8ceb2931e300",
+      "etag": "W/\"6b1fad0c-1321\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/04-events.md": {
+      "title": "4. 事件",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/04-events.md",
+      "category": "Cordis 框架教程",
+      "hash": "4a5596e902146f99413d262e5a70961ebf6bcc79bfae6bcc68bb40023b52319f",
+      "etag": "W/\"6b1fad0c-1523\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
     "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/07-into-the-harness.md": {
       "title": "7. 进入 Harness",
       "url": "https://deepseek-harness.github.io/deepseek-harness/develop/cordis-tutorial/07-into-the-harness.md",
       "category": "Cordis 框架教程",
       "hash": "0d5417f18395960a196bd72d63786d0eae67ae9bfe36d8b6c4f5420a5d753ba2",
       "etag": "W/\"6b1fad0c-12b5\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/index.md": {
-      "title": "架构",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/index.md",
-      "category": "概念",
-      "hash": "c472f1bb24249872c6856b0edcb304a397913f31bcb913f8bf2afba92723e261",
-      "etag": "W/\"6b1fad0c-4cd2\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/capability-seams.md": {
-      "title": "能力服务",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/capability-seams.md",
-      "category": "概念",
-      "hash": "7dfa7a8eece4fa4b1a6a7a3832565050323da2ab18e6f225f49d06a59dddc5f2",
-      "etag": "W/\"6b1fad0c-1ba14\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/agent-lifecycle.md": {
-      "title": "Agent 生命周期",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/agent-lifecycle.md",
-      "category": "概念",
-      "hash": "74ad20ee67fd3a517963baf8707f94012a15fa916e18491852d628fdde777575",
-      "etag": "W/\"6b1fad0c-1780\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -325,12 +298,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/api-gateway.md": {
-      "title": "API Gateway",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/api-gateway.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/index.md": {
+      "title": "架构",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/index.md",
       "category": "概念",
-      "hash": "1a6f9f131f4da84b312ef007d4d7fd504ac0b88fa87d8f1631c070355336346a",
-      "etag": "W/\"6b1fad0c-4bf0\"",
+      "hash": "c472f1bb24249872c6856b0edcb304a397913f31bcb913f8bf2afba92723e261",
+      "etag": "W/\"6b1fad0c-4cd2\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -343,21 +316,30 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/experimental-persistence-catalog.md": {
-      "title": "实验性持久化记录",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/experimental-persistence-catalog.md",
-      "category": "生成参考",
-      "hash": "a723bc7aea548c2738619429b2079a3cc5da6c994715d6b22c34265d7e31f5cf",
-      "etag": "W/\"6b1fad0c-1dfd\"",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/capability-seams.md": {
+      "title": "能力服务",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/capability-seams.md",
+      "category": "概念",
+      "hash": "7dfa7a8eece4fa4b1a6a7a3832565050323da2ab18e6f225f49d06a59dddc5f2",
+      "etag": "W/\"6b1fad0c-1ba14\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/context.md": {
-      "title": "Context",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/context.md",
-      "category": "Cordis API",
-      "hash": "6fc40c8b1b96e585c665d3c20f5eb93eac71bcc25d4c56545255b9f22c07e690",
-      "etag": "W/\"6b1fad0c-374e\"",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/api-gateway.md": {
+      "title": "API Gateway",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/api-gateway.md",
+      "category": "概念",
+      "hash": "1a6f9f131f4da84b312ef007d4d7fd504ac0b88fa87d8f1631c070355336346a",
+      "etag": "W/\"6b1fad0c-4bf0\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/tool-catalog.md": {
+      "title": "Tool Schema",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/tool-catalog.md",
+      "category": "生成参考",
+      "hash": "064dd5784fc3e5ef7c68e8056ed1b2df2c1cc17d60d97764f3fea717862d19e8",
+      "etag": "W/\"6b1fad0c-1f061\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -370,12 +352,30 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/context.md": {
+      "title": "Context",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/context.md",
+      "category": "Cordis API",
+      "hash": "6fc40c8b1b96e585c665d3c20f5eb93eac71bcc25d4c56545255b9f22c07e690",
+      "etag": "W/\"6b1fad0c-374e\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
     "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/events.md": {
       "title": "Events",
       "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/events.md",
       "category": "Cordis API",
       "hash": "130a1d52b08dbc59873774d3af281bbffac5e2fd85e3dda8ed8c5c177f2c6ec6",
       "etag": "W/\"6b1fad0c-2297\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/agent-lifecycle.md": {
+      "title": "Agent 生命周期",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/agent-lifecycle.md",
+      "category": "概念",
+      "hash": "74ad20ee67fd3a517963baf8707f94012a15fa916e18491852d628fdde777575",
+      "etag": "W/\"6b1fad0c-1780\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -397,48 +397,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/registry.md": {
-      "title": "Plugin Registry",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/registry.md",
-      "category": "Cordis API",
-      "hash": "072bafd7844d33d22c49b0304cba5d878d967d14e88aea3cf7cad8f532a5e59c",
-      "etag": "W/\"6b1fad0c-164e\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/tool-catalog.md": {
-      "title": "Tool Schema",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/tool-catalog.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/experimental-persistence-catalog.md": {
+      "title": "实验性持久化记录",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/experimental-persistence-catalog.md",
       "category": "生成参考",
-      "hash": "064dd5784fc3e5ef7c68e8056ed1b2df2c1cc17d60d97764f3fea717862d19e8",
-      "etag": "W/\"6b1fad0c-1f061\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/service.md": {
-      "title": "Service",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/service.md",
-      "category": "Cordis API",
-      "hash": "d45262c42b3f132b245890a1332771cd14cbf2cc6e4ff567ee7fbd92413d7e65",
-      "etag": "W/\"6b1fad0c-e1b\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-a-package.md": {
-      "title": "新增 Package",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-a-package.md",
-      "category": "开发手册",
-      "hash": "b686b674c59432375969f66317caf352ddee26b4e28e701fa81243d3f15d705b",
-      "etag": "W/\"6b1fad0c-45e3\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-an-llm-adapter.md": {
-      "title": "新增 LLM Adapter",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-an-llm-adapter.md",
-      "category": "开发手册",
-      "hash": "62e427ea61b0e30cf8d1650f3c94e736532a8305123f968bf4181e7738428d17",
-      "etag": "W/\"6b1fad0c-106c\"",
+      "hash": "a723bc7aea548c2738619429b2079a3cc5da6c994715d6b22c34265d7e31f5cf",
+      "etag": "W/\"6b1fad0c-1dfd\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -448,6 +412,15 @@
       "category": "Cordis API",
       "hash": "13d9ed89f4e4f5001cf56cdb6e7ab22048979ba647ef91bd7f35599344088df8",
       "etag": "W/\"6b1fad0c-1996\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-a-package.md": {
+      "title": "新增 Package",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-a-package.md",
+      "category": "开发手册",
+      "hash": "b686b674c59432375969f66317caf352ddee26b4e28e701fa81243d3f15d705b",
+      "etag": "W/\"6b1fad0c-45e3\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -469,12 +442,39 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/service.md": {
+      "title": "Service",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/service.md",
+      "category": "Cordis API",
+      "hash": "d45262c42b3f132b245890a1332771cd14cbf2cc6e4ff567ee7fbd92413d7e65",
+      "etag": "W/\"6b1fad0c-e1b\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
     "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/extension-cookbook.md": {
       "title": "扩展模式",
       "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/extension-cookbook.md",
       "category": "开发手册",
       "hash": "8f8fb86e8b7d911557ccc0aeb07ad78ee9d5a63cbbb1d75b874f4e31fc95e7b8",
       "etag": "W/\"6b1fad0c-3566\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/registry.md": {
+      "title": "Plugin Registry",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-api/registry.md",
+      "category": "Cordis API",
+      "hash": "072bafd7844d33d22c49b0304cba5d878d967d14e88aea3cf7cad8f532a5e59c",
+      "etag": "W/\"6b1fad0c-164e\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-a-settings-card.md": {
+      "title": "新增设置页",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-a-settings-card.md",
+      "category": "开发手册",
+      "hash": "25f7f45240148b9c1b6ac09ef651c161296aa170e05cee172f631332ee8160e2",
+      "etag": "W/\"6b1fad0c-12cf\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -496,33 +496,6 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-query.md": {
-      "title": "会话查询",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-query.md",
-      "category": "会话与持久化",
-      "hash": "cd15230fb419614ed468d9b843ba15dfce0ee6b44867aa3f1f5ade84d59ddfdd",
-      "etag": "W/\"6b1fad0c-56bd\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session.md": {
-      "title": "会话",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session.md",
-      "category": "会话与持久化",
-      "hash": "02d1ab1b8bf080e2fa23d427c57df62eef94f5565249696f8bf4cf69ec64ba1e",
-      "etag": "W/\"6b1fad0c-19784\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-a-settings-card.md": {
-      "title": "新增设置页",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-a-settings-card.md",
-      "category": "开发手册",
-      "hash": "25f7f45240148b9c1b6ac09ef651c161296aa170e05cee172f631332ee8160e2",
-      "etag": "W/\"6b1fad0c-12cf\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
     "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/scope.md": {
       "title": "作用域",
       "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/scope.md",
@@ -532,12 +505,21 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-projection.md": {
-      "title": "会话投影",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-projection.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-an-llm-adapter.md": {
+      "title": "新增 LLM Adapter",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/cookbook/adding-an-llm-adapter.md",
+      "category": "开发手册",
+      "hash": "62e427ea61b0e30cf8d1650f3c94e736532a8305123f968bf4181e7738428d17",
+      "etag": "W/\"6b1fad0c-106c\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-query.md": {
+      "title": "会话查询",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-query.md",
       "category": "会话与持久化",
-      "hash": "73ec6cf6b28c4d085520c33bb38bdd9bca17430451b3ec98e191ffc14b05023e",
-      "etag": "W/\"6b1fad0c-6f9a\"",
+      "hash": "cd15230fb419614ed468d9b843ba15dfce0ee6b44867aa3f1f5ade84d59ddfdd",
+      "etag": "W/\"6b1fad0c-56bd\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -550,21 +532,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/spill.md": {
-      "title": "Spill 存储",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/spill.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session.md": {
+      "title": "会话",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session.md",
       "category": "会话与持久化",
-      "hash": "6ccf96a9bb36cdef7436bd982daaaf7907721d717c5b2901402e4715f6618791",
-      "etag": "W/\"6b1fad0c-1da1\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-title.md": {
-      "title": "会话标题",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-title.md",
-      "category": "会话与持久化",
-      "hash": "a213a7e53d4759e5c3ffe91712874c4099b3df1e8e20634dfc614f98d012cb5c",
-      "etag": "W/\"6b1fad0c-2516\"",
+      "hash": "02d1ab1b8bf080e2fa23d427c57df62eef94f5565249696f8bf4cf69ec64ba1e",
+      "etag": "W/\"6b1fad0c-19784\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -577,21 +550,39 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/llm-streaming.md": {
-      "title": "LLM 流式响应",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/llm-streaming.md",
-      "category": "模型与上下文",
-      "hash": "073a15616edac1b3a479b4f00c2ce5cd34e46d2c2f3b3e183665368f7f2cbfc1",
-      "etag": "W/\"6b1fad0c-133d5\"",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-projection.md": {
+      "title": "会话投影",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-projection.md",
+      "category": "会话与持久化",
+      "hash": "73ec6cf6b28c4d085520c33bb38bdd9bca17430451b3ec98e191ffc14b05023e",
+      "etag": "W/\"6b1fad0c-6f9a\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/token-meter.md": {
-      "title": "Token 计量",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/token-meter.md",
-      "category": "模型与上下文",
-      "hash": "b258f12f31dec896c490a1562c5ec1a42eb8e3592cf5ab6f11593ae0aae52b4a",
-      "etag": "W/\"6b1fad0c-1f72\"",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/spill.md": {
+      "title": "Spill 存储",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/spill.md",
+      "category": "会话与持久化",
+      "hash": "6ccf96a9bb36cdef7436bd982daaaf7907721d717c5b2901402e4715f6618791",
+      "etag": "W/\"6b1fad0c-1da1\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-telemetry.md": {
+      "title": "遥测",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-telemetry.md",
+      "category": "会话与持久化",
+      "hash": "c2fbd31d3d76a10f6f2422a01a5a5394b176d2c2049334d9aaac3b5f6df02094",
+      "etag": "W/\"6b1fad0c-32d9\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-title.md": {
+      "title": "会话标题",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-title.md",
+      "category": "会话与持久化",
+      "hash": "a213a7e53d4759e5c3ffe91712874c4099b3df1e8e20634dfc614f98d012cb5c",
+      "etag": "W/\"6b1fad0c-2516\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -604,12 +595,21 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-telemetry.md": {
-      "title": "遥测",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/session-telemetry.md",
-      "category": "会话与持久化",
-      "hash": "c2fbd31d3d76a10f6f2422a01a5a5394b176d2c2049334d9aaac3b5f6df02094",
-      "etag": "W/\"6b1fad0c-32d9\"",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/token-meter.md": {
+      "title": "Token 计量",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/token-meter.md",
+      "category": "模型与上下文",
+      "hash": "b258f12f31dec896c490a1562c5ec1a42eb8e3592cf5ab6f11593ae0aae52b4a",
+      "etag": "W/\"6b1fad0c-1f72\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/llm-streaming.md": {
+      "title": "LLM 流式响应",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/llm-streaming.md",
+      "category": "模型与上下文",
+      "hash": "073a15616edac1b3a479b4f00c2ce5cd34e46d2c2f3b3e183665368f7f2cbfc1",
+      "etag": "W/\"6b1fad0c-133d5\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -631,24 +631,6 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/subprocess.md": {
-      "title": "子进程",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/subprocess.md",
-      "category": "执行与工具",
-      "hash": "5e057c7cbbc68064ba5ee9069d823fbb8d1bf393097c36a6b031588e62e27909",
-      "etag": "W/\"6b1fad0c-4bc3\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/terminal.md": {
-      "title": "PTY 会话",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/terminal.md",
-      "category": "执行与工具",
-      "hash": "e76e4a382514977ee80668462055f26518d0ff13ea06177eaf6caab20a2dcee1",
-      "etag": "W/\"6b1fad0c-21fb\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
     "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/shell.md": {
       "title": "Bash 执行",
       "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/shell.md",
@@ -658,21 +640,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/filesystem.md": {
-      "title": "文件系统",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/filesystem.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/subprocess.md": {
+      "title": "子进程",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/subprocess.md",
       "category": "执行与工具",
-      "hash": "017718a203b5570d4aab1a82c1d686eb362ec12a98b73aa5b10fdb86782b8df7",
-      "etag": "W/\"6b1fad0c-adcf\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web.md": {
-      "title": "Web 访问",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web.md",
-      "category": "执行与工具",
-      "hash": "1d0f45fcc81ca1224388411618a6176ec73332851fad5ab39461d49ca466b846",
-      "etag": "W/\"6b1fad0c-4a05\"",
+      "hash": "5e057c7cbbc68064ba5ee9069d823fbb8d1bf393097c36a6b031588e62e27909",
+      "etag": "W/\"6b1fad0c-4bc3\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -703,21 +676,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/workflow.md": {
-      "title": "工作流",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/workflow.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/computer-use.md": {
+      "title": "自动电脑操作",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/computer-use.md",
       "category": "执行与工具",
-      "hash": "34b5d1734a0bae72f5bc29c1ba6d19ff278481003797d05b3670a00a92b19622",
-      "etag": "W/\"6b1fad0c-414d\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/subagent.md": {
-      "title": "子智能体",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/subagent.md",
-      "category": "执行与工具",
-      "hash": "2890f857141694af396c8f17c53a876a98bb1841d92545ddf80d39936a39963a",
-      "etag": "W/\"6b1fad0c-9c27\"",
+      "hash": "2e669e4923acf2e3fb844f4cb444e90ecc3f9575226ac1d0b18534c769a9be68",
+      "etag": "W/\"6b1fad0c-4af6\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -730,21 +694,39 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/sandbox.md": {
-      "title": "沙箱",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/sandbox.md",
-      "category": "策略与交互",
-      "hash": "2faa71e5b117a36e75c44870c7eac703e376e3beabe70017da46a2cccb9d7903",
-      "etag": "W/\"6b1fad0c-4195\"",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/workflow.md": {
+      "title": "工作流",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/workflow.md",
+      "category": "执行与工具",
+      "hash": "34b5d1734a0bae72f5bc29c1ba6d19ff278481003797d05b3670a00a92b19622",
+      "etag": "W/\"6b1fad0c-414d\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/computer-use.md": {
-      "title": "自动电脑操作",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/computer-use.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web.md": {
+      "title": "Web 访问",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web.md",
       "category": "执行与工具",
-      "hash": "2e669e4923acf2e3fb844f4cb444e90ecc3f9575226ac1d0b18534c769a9be68",
-      "etag": "W/\"6b1fad0c-4af6\"",
+      "hash": "1d0f45fcc81ca1224388411618a6176ec73332851fad5ab39461d49ca466b846",
+      "etag": "W/\"6b1fad0c-4a05\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/terminal.md": {
+      "title": "PTY 会话",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/terminal.md",
+      "category": "执行与工具",
+      "hash": "e76e4a382514977ee80668462055f26518d0ff13ea06177eaf6caab20a2dcee1",
+      "etag": "W/\"6b1fad0c-21fb\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/subagent.md": {
+      "title": "子智能体",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/subagent.md",
+      "category": "执行与工具",
+      "hash": "2890f857141694af396c8f17c53a876a98bb1841d92545ddf80d39936a39963a",
+      "etag": "W/\"6b1fad0c-9c27\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -757,12 +739,21 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/plan.md": {
-      "title": "计划模式",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/plan.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/sandbox.md": {
+      "title": "沙箱",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/sandbox.md",
       "category": "策略与交互",
-      "hash": "98c9dcb53796b6e212ec3db5427bd46a7fb75975ed77bc1be8f5a671e38da9ef",
-      "etag": "W/\"6b1fad0c-2298\"",
+      "hash": "2faa71e5b117a36e75c44870c7eac703e376e3beabe70017da46a2cccb9d7903",
+      "etag": "W/\"6b1fad0c-4195\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/filesystem.md": {
+      "title": "文件系统",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/filesystem.md",
+      "category": "执行与工具",
+      "hash": "017718a203b5570d4aab1a82c1d686eb362ec12a98b73aa5b10fdb86782b8df7",
+      "etag": "W/\"6b1fad0c-adcf\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -775,12 +766,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/goal.md": {
-      "title": "目标",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/goal.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/plan.md": {
+      "title": "计划模式",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/plan.md",
       "category": "策略与交互",
-      "hash": "dfdaf702ea6182769aba3fae781511901077ac35b8fe4e17d613cfdc1663ddf0",
-      "etag": "W/\"6b1fad0c-2ee8\"",
+      "hash": "98c9dcb53796b6e212ec3db5427bd46a7fb75975ed77bc1be8f5a671e38da9ef",
+      "etag": "W/\"6b1fad0c-2298\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -793,30 +784,30 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web-server.md": {
-      "title": "HTTP 服务器",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web-server.md",
-      "category": "平台与接入",
-      "hash": "d8171bfc1b5510eea336c18d5081521aab3f8adba0ea8a5bfaf21e9cc8e675e2",
-      "etag": "W/\"6b1fad0c-9132\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web-client.md": {
-      "title": "Web Client 架构",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web-client.md",
-      "category": "平台与接入",
-      "hash": "68655aa88db939a615e4945eb2abe8e8427139eda9f7db4e8df0ff4aac3dc913",
-      "etag": "W/\"6b1fad0c-49b4\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
     "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/commands.md": {
       "title": "命令",
       "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/commands.md",
       "category": "策略与交互",
       "hash": "b88505be91e9cc86e2f96625021e0d8642aa2dd9bfb4d9e898170c1f96b98298",
       "etag": "W/\"6b1fad0c-28d5\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/goal.md": {
+      "title": "目标",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/goal.md",
+      "category": "策略与交互",
+      "hash": "dfdaf702ea6182769aba3fae781511901077ac35b8fe4e17d613cfdc1663ddf0",
+      "etag": "W/\"6b1fad0c-2ee8\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web-server.md": {
+      "title": "HTTP 服务器",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web-server.md",
+      "category": "平台与接入",
+      "hash": "d8171bfc1b5510eea336c18d5081521aab3f8adba0ea8a5bfaf21e9cc8e675e2",
+      "etag": "W/\"6b1fad0c-9132\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -829,21 +820,30 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/conversation.md": {
-      "title": "Conversation 组装",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/conversation.md",
-      "category": "平台与接入",
-      "hash": "b2cf8d64027b301f868b47a3fb1e933d9c099b36740fb2dd24174d516d3b7700",
-      "etag": "W/\"6b1fad0c-61b5\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
     "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/schedule.md": {
       "title": "定时提醒",
       "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/schedule.md",
       "category": "策略与交互",
       "hash": "c31aab84705cea636e095b79eec079f2937565f0e7be1e48e99afb6f69909380",
       "etag": "W/\"6b1fad0c-6603\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/slots.md": {
+      "title": "客户端 Slots",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/slots.md",
+      "category": "平台与接入",
+      "hash": "867e768f1d73ba3c29fb15be467d8a327f685b07aa9b27ab06ba053bbf8b1d62",
+      "etag": "W/\"6b1fad0c-6b8f\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web-client.md": {
+      "title": "Web Client 架构",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/web-client.md",
+      "category": "平台与接入",
+      "hash": "68655aa88db939a615e4945eb2abe8e8427139eda9f7db4e8df0ff4aac3dc913",
+      "etag": "W/\"6b1fad0c-49b4\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -865,12 +865,21 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/workspace.md": {
-      "title": "工作区",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/workspace.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/storage.md": {
+      "title": "存储",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/storage.md",
       "category": "平台与接入",
-      "hash": "747917f48159f1394d699864ac85d3d521fcea9b06f83b785e5fdca42ad58daf",
-      "etag": "W/\"6b1fad0c-c3ef\"",
+      "hash": "b6820a75ea0ff04907ea1dd03241f941806f340a1f9569f3ce56cd176bbbc8ef",
+      "etag": "W/\"6b1fad0c-57cd\"",
+      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
+      "checkedAt": "2026-12-16T13:48:48.260Z"
+    },
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/conversation.md": {
+      "title": "Conversation 组装",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/conversation.md",
+      "category": "平台与接入",
+      "hash": "b2cf8d64027b301f868b47a3fb1e933d9c099b36740fb2dd24174d516d3b7700",
+      "etag": "W/\"6b1fad0c-61b5\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -883,12 +892,12 @@
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/storage.md": {
-      "title": "存储",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/storage.md",
+    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/workspace.md": {
+      "title": "工作区",
+      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/workspace.md",
       "category": "平台与接入",
-      "hash": "b6820a75ea0ff04907ea1dd03241f941806f340a1f9569f3ce56cd176bbbc8ef",
-      "etag": "W/\"6b1fad0c-57cd\"",
+      "hash": "747917f48159f1394d699864ac85d3d521fcea9b06f83b785e5fdca42ad58daf",
+      "etag": "W/\"6b1fad0c-c3ef\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
     },
@@ -909,30 +918,21 @@
       "etag": "W/\"6b1fad0c-40eb\"",
       "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
       "checkedAt": "2026-12-16T13:48:48.260Z"
-    },
-    "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/slots.md": {
-      "title": "客户端 Slots",
-      "url": "https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/slots.md",
-      "category": "平台与接入",
-      "hash": "867e768f1d73ba3c29fb15be467d8a327f685b07aa9b27ab06ba053bbf8b1d62",
-      "etag": "W/\"6b1fad0c-6b8f\"",
-      "lastModified": "Mon, 14 Dec 2026 08:47:08 GMT",
-      "checkedAt": "2026-12-16T13:48:48.260Z"
     }
   },
   "npm": {
     "latest": "0.3.0-rc.4",
     "previous": "0.3.0-rc.3",
     "tags": {
-      "alpha": "0.3.0-alpha.1",
+      "alpha": "0.4.0-alpha.1",
       "latest": "0.3.0-rc.4",
-      "next": "0.3.0-rc.4"
+      "next": "0.3.0-rc.5"
     },
-    "checkedAt": "2026-12-22T09:39:34.812Z"
+    "checkedAt": "2026-12-25T09:39:06.067Z"
   },
   "community": {
     "issues": [],
-    "checkedAt": "2026-12-22T09:39:34.812Z",
+    "checkedAt": "2026-12-25T09:39:06.067Z",
     "total": 0
   },
   "releases": [
@@ -958,178 +958,186 @@
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-alpha.1",
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.3",
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.2",
-    "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.4"
+    "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.4",
+    "tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.1",
+    "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.5"
   ],
   "plugins": {
     "recent": [
       {
-        "fullName": "Silicon-Based-Latent-Space/dsh-enhance-silicon-based",
-        "name": "dsh-enhance-silicon-based",
-        "url": "https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based",
-        "description": "更好的 DSH - 面向 DeepSeek Harness 的增强合集",
-        "stars": 17,
+        "fullName": "qformat/kge-director",
+        "name": "kge-director",
+        "url": "https://github.com/qformat/kge-director",
+        "description": "K哥导演台 · DSH 上的 AI 短剧一条龙导演台（内测版）：剧本/分镜/角色音色/MiniMax-H3 生成/成片 + 套件管家一键安装",
+        "stars": 0,
         "language": "JavaScript",
-        "updatedAt": "2026-12-22T08:29:52Z",
+        "updatedAt": "2026-12-25T08:11:17Z",
         "topics": [
-          "deepseek-harness",
-          "dsh",
-          "dsh-bundle",
-          "dsh-plugin"
+          "ai-drama",
+          "ai-short-drama",
+          "breeze-tts",
+          "comfyui"
         ]
       },
       {
-        "fullName": "fanmao87/dsh-followup",
-        "name": "dsh-followup",
-        "url": "https://github.com/fanmao87/dsh-followup",
-        "description": "DSH web plugin: left-select follow-up questions with session context in a sidebar panel or floating windows",
+        "fullName": "4zhmv6zvj2-afk/essay-writer",
+        "name": "essay-writer",
+        "url": "https://github.com/4zhmv6zvj2-afk/essay-writer",
+        "description": "Local MCP server for academic essays & referencing (Antigravity, Grok Build, DeepSeek Harness & standard stdio MCP): real PDFs, UK/AU Harvard & APA 7th, Word .docx.",
         "stars": 1,
-        "language": "JavaScript",
-        "updatedAt": "2026-12-15T13:04:07Z",
-        "topics": [
-          "deepseek-harness",
-          "dsh",
-          "dsh-followup",
-          "dsh-plugin"
-        ]
-      },
-      {
-        "fullName": "yhhhh0914thu/dsh-progress-mail",
-        "name": "dsh-progress-mail",
-        "url": "https://github.com/yhhhh0914thu/dsh-progress-mail",
-        "description": "Owner-only SMTP progress notifications for DeepSeek Harness with explicit authorization and persistent deduplication.",
-        "stars": 0,
-        "language": "JavaScript",
-        "updatedAt": "2026-12-22T09:38:34Z",
-        "topics": [
-          "dsh-plugin"
-        ]
-      },
-      {
-        "fullName": "floohubAI/worklog",
-        "name": "worklog",
-        "url": "https://github.com/floohubAI/worklog",
-        "description": "workLog turns information scattered across your chats with an agent into tasks, to-dos, and progress records you can track, independent of agents' memory..",
-        "stars": 0,
         "language": "Python",
-        "updatedAt": "2026-12-03T01:50:18Z",
+        "updatedAt": "2026-12-24T01:10:26Z",
         "topics": [
-          "agent-handoff",
-          "agent-skills",
-          "codex-plugin",
-          "coding-agents"
-        ]
-      },
-      {
-        "fullName": "kenanzwx/dsh-panel-anchor-fix",
-        "name": "dsh-panel-anchor-fix",
-        "url": "https://github.com/kenanzwx/dsh-panel-anchor-fix",
-        "description": "把 DSH 输入区下方「会话统计 / Token 用量 / 上下文已用」三个弹窗固定在输入栏上方，不再随对话滚动或窗口缩放漂移。Keeps the composer popovers anchored above the input bar.",
-        "stars": 1,
-        "language": "JavaScript",
-        "updatedAt": "2026-12-10T06:44:05Z",
-        "topics": [
-          "deepseek-harness",
-          "dsh",
-          "dsh-plugin"
-        ]
-      },
-      {
-        "fullName": "tutict/dsh-plugin-looppilot",
-        "name": "dsh-plugin-looppilot",
-        "url": "https://github.com/tutict/dsh-plugin-looppilot",
-        "description": "DeepSeek Harness (dsh) plugin for LoopPilot: bundled execution-control Skill (79 pure-runtime files) + optional Cordis runtime guards.",
-        "stars": 0,
-        "language": "PowerShell",
-        "updatedAt": "2026-12-22T05:58:24Z",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "cordis",
+          "academic-writing",
+          "antigravity",
+          "apa",
           "deepseek-harness"
         ]
       },
       {
-        "fullName": "zunyu7971-cell/dsh-token-xray",
-        "name": "dsh-token-xray",
-        "url": "https://github.com/zunyu7971-cell/dsh-token-xray",
-        "description": "DeepSeek Harness (DSH) 上下文 X 光透视仪 & Prompt Cache 省钱手术刀：零依赖、零构建、实时监控缓存断崖与上下文瘦身",
+        "fullName": "gx18391303625-afk/xander-zaozao-xiaban",
+        "name": "xander-zaozao-xiaban",
+        "url": "https://github.com/gx18391303625-afk/xander-zaozao-xiaban",
+        "description": "Xander（自用）早早下班小助手",
+        "stars": 6,
+        "language": "JavaScript",
+        "updatedAt": "2026-11-29T06:55:49Z",
+        "topics": [
+          "dsh-plugin"
+        ]
+      },
+      {
+        "fullName": "mack-hx/dsh-team-pulse",
+        "name": "dsh-team-pulse",
+        "url": "https://github.com/mack-hx/dsh-team-pulse",
+        "description": "Multi-agent team console for DeepSeek Harness with visible native sessions, shared workspaces, and cost-aware model fallback.",
         "stars": 0,
         "language": "JavaScript",
-        "updatedAt": "2026-12-22T09:36:51Z",
+        "updatedAt": "2026-12-24T17:07:08Z",
         "topics": [
-          "ai-agent",
-          "deepseek",
+          "deepseek-harness",
+          "dsh-plugin",
+          "multi-agent"
+        ]
+      },
+      {
+        "fullName": "SuiNa233/petit-planet-flower-layout",
+        "name": "petit-planet-flower-layout",
+        "url": "https://github.com/SuiNa233/petit-planet-flower-layout",
+        "description": "Petit Planet flower hybridization layout calculator for DeepSeek Harness, with expected-yield optimization, manual layout comparison, and Monte Carlo simulation.",
+        "stars": 0,
+        "language": "JavaScript",
+        "updatedAt": "2026-12-25T09:37:07Z",
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "flower-breeding"
+        ]
+      },
+      {
+        "fullName": "kyumm-lucky/dsh-pixel-fish",
+        "name": "dsh-pixel-fish",
+        "url": "https://github.com/kyumm-lucky/dsh-pixel-fish",
+        "description": "深海鲸娘：DeepSeek Harness 的可配置全局像素桌宠，支持实时设置、互动陪伴、桌面捣蛋与自定义对白。",
+        "stars": 1,
+        "language": "JavaScript",
+        "updatedAt": "2026-12-24T13:00:39Z",
+        "topics": [
+          "deepseek-harness",
+          "desktop-pet",
+          "dsh-plugin",
+          "mit-license"
+        ]
+      },
+      {
+        "fullName": "nexu-io/open-design",
+        "name": "open-design",
+        "url": "https://github.com/nexu-io/open-design",
+        "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+        "stars": 113481,
+        "language": "TypeScript",
+        "updatedAt": "2026-12-25T09:36:55Z",
+        "topics": [
+          "agent-skills",
+          "ai-design",
+          "byok",
+          "claude-code-for-design"
+        ]
+      },
+      {
+        "fullName": "Raysnows/dsh-agent-pro",
+        "name": "dsh-agent-pro",
+        "url": "https://github.com/Raysnows/dsh-agent-pro",
+        "description": "Multi-agent teams (orchestration, task boards, chat), experience memory and PTC-optimized Qianyu/Yuansheng presets for DeepSeek Harness.",
+        "stars": 0,
+        "language": "JavaScript",
+        "updatedAt": "2026-12-25T07:50:19Z",
+        "topics": [
+          "agent-preset",
+          "dsh",
+          "dsh-plugin",
+          "memory"
+        ]
+      },
+      {
+        "fullName": "welsione/dsh-plugins",
+        "name": "dsh-plugins",
+        "url": "https://github.com/welsione/dsh-plugins",
+        "description": "DeepSeek Harness plugins monorepo — currently dsh-subagent-antigravity: Google Antigravity CLI as a one-shot coding subagent.",
+        "stars": 0,
+        "language": "JavaScript",
+        "updatedAt": "2026-12-25T06:38:45Z",
+        "topics": [
+          "antigravity",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin"
+        ]
+      },
+      {
+        "fullName": "Weidows/dsh-whalechan-herself",
+        "name": "dsh-whalechan-herself",
+        "url": "https://github.com/Weidows/dsh-whalechan-herself",
+        "description": "给 DeepSeek Harness 装一个鲸鱼娘（DeepSeek娘）Agent 预设：完整干活能力 + 人设，开工吐槽、收工讨饭，按概率发表情包（设置页可调）。",
+        "stars": 5,
+        "language": "JavaScript",
+        "updatedAt": "2026-12-23T19:39:15Z",
+        "topics": [
+          "agent-preset",
+          "deepseek-chan",
           "deepseek-harness",
           "dsh-plugin"
         ]
       },
       {
-        "fullName": "huzuoqi/dsh-feishu-link-preview",
-        "name": "dsh-feishu-link-preview",
-        "url": "https://github.com/huzuoqi/dsh-feishu-link-preview",
-        "description": "Feishu and Lark link previews for DeepSeek Harness Web",
+        "fullName": "QWQcool/dsh-trivium",
+        "name": "dsh-trivium",
+        "url": "https://github.com/QWQcool/dsh-trivium",
+        "description": "In-process graph memory kernel for DeepSeek Harness, backed by TriviumDB.",
+        "stars": 5,
+        "language": "JavaScript",
+        "updatedAt": "2026-12-21T14:37:35Z",
+        "topics": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "memory",
+          "triviumdb"
+        ]
+      },
+      {
+        "fullName": "JY129279/dsh-context-compression-options",
+        "name": "dsh-context-compression-options",
+        "url": "https://github.com/JY129279/dsh-context-compression-options",
+        "description": "上下文压缩选项 — DSH 0.3.0-rc.2 插件：按保留优先级榜重建压缩上下文，支持逐条手额定级与定位、压缩前存档、带边界的同会话回退，以及校验官方更新后经 HMR 热加载新版本。",
         "stars": 0,
         "language": "JavaScript",
-        "updatedAt": "2026-12-22T08:39:26Z",
+        "updatedAt": "2026-12-25T09:35:33Z",
         "topics": [
+          "context-compression",
+          "context-management",
+          "deepseek-harness",
           "dsh-plugin"
-        ]
-      },
-      {
-        "fullName": "akshaydev17-portfolio-apps/quiz-app",
-        "name": "quiz-app",
-        "url": "https://github.com/akshaydev17-portfolio-apps/quiz-app",
-        "description": "Invite-only, timed, multiple-choice quizzes. Python Cloudflare Worker + D1, Next.js static export, Cloudflare Access (OTP).",
-        "stars": 0,
-        "language": "Python",
-        "updatedAt": "2026-12-21T08:53:59Z",
-        "topics": [
-          "cloudflare-access",
-          "cloudflare-d1",
-          "cloudflare-workers",
-          "dsh-plugin"
-        ]
-      },
-      {
-        "fullName": "alchaincyf/nuwa-skill",
-        "name": "nuwa-skill",
-        "url": "https://github.com/alchaincyf/nuwa-skill",
-        "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-        "stars": 40988,
-        "language": "Python",
-        "updatedAt": "2026-12-22T09:37:04Z",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "claude-code",
-          "claude-code-skills"
-        ]
-      },
-      {
-        "fullName": "libin199395-arch/dsh-plugin-solution",
-        "name": "dsh-plugin-solution",
-        "url": "https://github.com/libin199395-arch/dsh-plugin-solution",
-        "description": "方案工作台",
-        "stars": 3,
-        "language": "TypeScript",
-        "updatedAt": "2026-12-11T10:08:01Z",
-        "topics": [
-          "dsh-plugin"
-        ]
-      },
-      {
-        "fullName": "alchaincyf/huashu-design",
-        "name": "huashu-design",
-        "url": "https://github.com/alchaincyf/huashu-design",
-        "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-        "stars": 32688,
-        "language": "HTML",
-        "updatedAt": "2026-12-22T09:37:27Z",
-        "topics": [
-          "agent-skills",
-          "ai-design",
-          "animation",
-          "claude-code"
         ]
       }
     ],
@@ -1139,9 +1147,9 @@
         "name": "rea",
         "url": "https://github.com/morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-        "stars": 507235,
+        "stars": 510299,
         "language": "TypeScript",
-        "updatedAt": "2026-12-22T09:39:19Z",
+        "updatedAt": "2026-12-25T09:35:43Z",
         "topics": [
           "agent-skills",
           "ai",
@@ -1154,9 +1162,9 @@
         "name": "deepseek-harness",
         "url": "https://github.com/deepseek-ai/deepseek-harness",
         "description": "DeepSeek Harness: Everything is a Plugin.",
-        "stars": 298571,
+        "stars": 300078,
         "language": "TypeScript",
-        "updatedAt": "2026-12-22T09:38:39Z",
+        "updatedAt": "2026-12-25T09:37:28Z",
         "topics": [
           "ai-agents",
           "cordis",
@@ -1169,9 +1177,9 @@
         "name": "archify",
         "url": "https://github.com/tt-a1i/archify",
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "stars": 113136,
+        "stars": 113984,
         "language": "JavaScript",
-        "updatedAt": "2026-12-22T09:35:33Z",
+        "updatedAt": "2026-12-25T09:37:42Z",
         "topics": [
           "agent-skills",
           "ai-agents",
@@ -1184,9 +1192,9 @@
         "name": "open-design",
         "url": "https://github.com/nexu-io/open-design",
         "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-        "stars": 113080,
+        "stars": 113481,
         "language": "TypeScript",
-        "updatedAt": "2026-12-22T09:29:49Z",
+        "updatedAt": "2026-12-25T09:36:55Z",
         "topics": [
           "agent-skills",
           "ai-design",
@@ -1199,9 +1207,9 @@
         "name": "dsh-our-free-model",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-        "stars": 100750,
+        "stars": 101696,
         "language": "JavaScript",
-        "updatedAt": "2026-12-22T09:30:26Z",
+        "updatedAt": "2026-12-25T09:34:39Z",
         "topics": [
           "ai-agents",
           "ai-gateway",
@@ -1210,13 +1218,28 @@
         ]
       },
       {
+        "fullName": "mvanhorn/last30days-skill",
+        "name": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "stars": 87462,
+        "language": "Python",
+        "updatedAt": "2026-12-25T09:38:14Z",
+        "topics": [
+          "agent-skills",
+          "ai-agent",
+          "artificial-intelligence",
+          "automation"
+        ]
+      },
+      {
         "fullName": "tw93/Mole",
         "name": "Mole",
         "url": "https://github.com/tw93/Mole",
         "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-        "stars": 78779,
+        "stars": 79030,
         "language": "Shell",
-        "updatedAt": "2026-12-22T09:34:42Z",
+        "updatedAt": "2026-12-25T09:17:18Z",
         "topics": [
           "analyzer",
           "appcleaner",
@@ -1229,9 +1252,9 @@
         "name": "dsh-Go",
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-        "stars": 69545,
+        "stars": 76187,
         "language": "Dart",
-        "updatedAt": "2026-12-22T09:39:02Z",
+        "updatedAt": "2026-12-25T09:38:54Z",
         "topics": [
           "ai-agent",
           "android",
@@ -1244,34 +1267,19 @@
         "name": "reactive-resume",
         "url": "https://github.com/reactive-resume/reactive-resume",
         "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
-        "stars": 46790,
+        "stars": 46956,
         "language": "TypeScript",
-        "updatedAt": "2026-12-22T09:08:50Z",
+        "updatedAt": "2026-12-25T08:57:46Z",
         "topics": [
           "agent-skills",
           "ai",
           "dsh-plugin",
           "hacktoberfest"
         ]
-      },
-      {
-        "fullName": "volcengine/OpenViking",
-        "name": "OpenViking",
-        "url": "https://github.com/volcengine/OpenViking",
-        "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-        "stars": 43958,
-        "language": "Python",
-        "updatedAt": "2026-12-22T09:03:06Z",
-        "topics": [
-          "agent-context",
-          "agent-memory",
-          "agent-plugins",
-          "agentic-rag"
-        ]
       }
     ],
-    "total": 41608,
-    "checkedAt": "2026-12-22T09:39:34.812Z",
-    "lastEventDate": "2026-12-22"
+    "total": 42548,
+    "checkedAt": "2026-12-25T09:39:06.067Z",
+    "lastEventDate": "2026-12-25"
   }
 }

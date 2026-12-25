@@ -1,0 +1,124 @@
+{
+  "lastRun": "2026-12-25T09:39:06.067Z",
+  "nextRun": "2026-12-28T03:00:00.000Z",
+  "schedule": "每 3 天 03:00（本机计划任务）/ GitHub Actions cron",
+  "durationMs": 2267,
+  "status": "ok",
+  "version": "0.3.0-rc.4",
+  "previousVersion": "0.3.0-rc.3",
+  "docPages": 102,
+  "docCategories": 19,
+  "pluginTotal": 42548,
+  "newEvents": 3,
+  "totalEvents": 53,
+  "sources": [
+    {
+      "id": "npm",
+      "name": "npm Registry",
+      "status": "ok",
+      "ms": 199,
+      "http": 200,
+      "items": 1,
+      "note": "v0.3.0-rc.4 · 3 个 tag"
+    },
+    {
+      "id": "releases",
+      "name": "GitHub Releases",
+      "status": "ok",
+      "ms": 437,
+      "http": 200,
+      "items": 10,
+      "note": "10 条 · 新增 2"
+    },
+    {
+      "id": "docs",
+      "name": "官方文档",
+      "status": "ok",
+      "ms": 1020,
+      "http": 200,
+      "items": 102,
+      "note": "102 页 · 更新 0 · 新增 0"
+    },
+    {
+      "id": "community",
+      "name": "社区议题",
+      "status": "ok",
+      "ms": 200,
+      "http": 200,
+      "items": 0,
+      "note": "0 个议题 · 最近 0 条"
+    },
+    {
+      "id": "plugins",
+      "name": "社区插件",
+      "status": "ok",
+      "ms": 390,
+      "http": 200,
+      "items": 12,
+      "note": "42548 个插件 · 最近更新 12"
+    }
+  ],
+  "changes": [
+    {
+      "type": "release",
+      "title": "GitHub Release · v0.4.0-alpha.1",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1"
+    },
+    {
+      "type": "release",
+      "title": "GitHub Release · v0.3.0-rc.5",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5"
+    },
+    {
+      "type": "community",
+      "title": "社区插件雷达：12 个新项目",
+      "url": "https://github.com/topics/dsh-plugin"
+    }
+  ],
+  "stats": {
+    "courses": 8,
+    "faqs": 14,
+    "scenarios": 6
+  },
+  "additions": [
+    {
+      "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.1",
+      "type": "release",
+      "title": "GitHub Release · v0.4.0-alpha.1",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+      "date": "2026-12-23T13:54:27Z",
+      "summary": "中文 | English 。 新增功能。 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui 。 工作区支持配置多个本地目录。 @LegGasai 。 体验优化。 改进 CUA 键鼠操作，新增鼠标相对位移，并改善系统键鼠授权与目标应用激活机制。 @CreatixChu , @Tuyixiang 。 CUA 在审批、提问或方案评审等待时显示暂停状态，同时新增状态提示胶囊。 @Tuyixiang 。 改进 MCP 服务器导入：新增 Kimi Code、ZC",
+      "tags": [
+        "release",
+        "预发布"
+      ],
+      "source": "GitHub Releases"
+    },
+    {
+      "id": "gh-tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.5",
+      "type": "release",
+      "title": "GitHub Release · v0.3.0-rc.5",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5",
+      "date": "2026-12-23T08:33:01Z",
+      "summary": "中文 | English 。 体验优化。 优化 pwsh 工具的参数兼容性，执行时支持省略 description 参数直接运行命令；同时优化前台命令超时转入后台时的状态显示 @mektpoy 。 Improvements。 Improve pwsh tool parameter compatibility so commands run directly when description is omitted, and improve status display for foreground commands ",
+      "tags": [
+        "release",
+        "预发布"
+      ],
+      "source": "GitHub Releases"
+    },
+    {
+      "id": "plugins-2026-12-25-653f45",
+      "type": "community",
+      "title": "社区插件雷达：12 个新项目",
+      "url": "https://github.com/topics/dsh-plugin",
+      "date": "2026-12-25T09:39:06.067Z",
+      "summary": "qformat/kge-director、4zhmv6zvj2-afk/essay-writer、gx18391303625-afk/xander-zaozao-xiaban、mack-hx/dsh-team-pulse",
+      "tags": [
+        "社区",
+        "插件"
+      ],
+      "source": "GitHub Topics"
+    }
+  ]
+}
