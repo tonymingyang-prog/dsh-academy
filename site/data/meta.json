@@ -1,22 +1,22 @@
 {
-  "lastRun": "2026-12-31T09:56:18.502Z",
-  "nextRun": "2027-01-03T03:00:00.000Z",
+  "lastRun": "2027-01-01T10:26:06.722Z",
+  "nextRun": "2027-01-04T03:00:00.000Z",
   "schedule": "每 3 天 03:00（本机计划任务）/ GitHub Actions cron",
-  "durationMs": 2322,
+  "durationMs": 2338,
   "status": "ok",
   "version": "0.4.0-rc.2",
   "previousVersion": "0.4.0-rc.1",
   "docPages": 102,
   "docCategories": 19,
-  "pluginTotal": 44289,
-  "newEvents": 4,
-  "totalEvents": 62,
+  "pluginTotal": 44514,
+  "newEvents": 2,
+  "totalEvents": 64,
   "sources": [
     {
       "id": "npm",
       "name": "npm Registry",
       "status": "ok",
-      "ms": 191,
+      "ms": 189,
       "http": 200,
       "items": 1,
       "note": "v0.4.0-rc.2 · 4 个 tag"
@@ -25,16 +25,16 @@
       "id": "releases",
       "name": "GitHub Releases",
       "status": "ok",
-      "ms": 298,
+      "ms": 246,
       "http": 200,
       "items": 10,
-      "note": "10 条 · 新增 2"
+      "note": "10 条 · 新增 1"
     },
     {
       "id": "docs",
       "name": "官方文档",
       "status": "ok",
-      "ms": 1115,
+      "ms": 1286,
       "http": 200,
       "items": 102,
       "note": "102 页 · 更新 0 · 新增 0"
@@ -43,7 +43,7 @@
       "id": "community",
       "name": "社区议题",
       "status": "ok",
-      "ms": 141,
+      "ms": 217,
       "http": 200,
       "items": 0,
       "note": "0 个议题 · 最近 0 条"
@@ -52,27 +52,17 @@
       "id": "plugins",
       "name": "社区插件",
       "status": "ok",
-      "ms": 493,
+      "ms": 375,
       "http": 200,
       "items": 12,
-      "note": "44289 个插件 · 最近更新 12"
+      "note": "44514 个插件 · 最近更新 12"
     }
   ],
   "changes": [
     {
       "type": "release",
-      "title": "npm 发布 @deepseek-ai/dsh 0.4.0-rc.2",
-      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.0-rc.2"
-    },
-    {
-      "type": "release",
-      "title": "GitHub Release · v0.4.1-alpha.1",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1"
-    },
-    {
-      "type": "release",
-      "title": "GitHub Release · v0.4.0-rc.2",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2"
+      "title": "GitHub Release · v0.4.1-alpha.2",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2"
     },
     {
       "type": "community",
